@@ -1,5 +1,5 @@
 {
-  "next_episode": 21,
+  "next_episode": 22,
   "episodes": [
     {
       "n": 1,
@@ -398,6 +398,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 28/11 (lancée 16:16 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Hiver inventé."
+    },
+    {
+      "n": 21,
+      "slug": "insectes_merge_21",
+      "date": "2026-11-29",
+      "theme": "Petites bêtes (insectes)",
+      "pattern": "spiral",
+      "base": [
+        130,
+        230,
+        215
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        520,
+        550
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 29/11 (13:15 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Petites bêtes inventé. Rebondissement : UN ASPIRATEUR !"
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

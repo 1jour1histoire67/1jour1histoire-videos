@@ -1,0 +1,182 @@
+{
+  "slug": "insectes_merge_21",
+  "episode": 21,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "BÊTE FINALE !",
+  "hook_voice": "Devine ce que devient cette petite fourmi !",
+  "twist_title": "UN ASPIRATEUR !",
+  "twist_boom": "VROUUUM !",
+  "twist_voice": [
+    "Oh non ! Un aspirateur géant fait le ménage dans le jardin !",
+    "Il aspire tout le monde, accrochez-vous aux brindilles !",
+    "Ouf, son sac est plein, il est tombé en panne ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Super... luciole !",
+  "extra": {
+    "2": [
+      "La chenille a mangé toute la salade !"
+    ],
+    "3": [
+      "L'abeille fait du miel tout doux !"
+    ],
+    "4": [
+      "L'escargot arrive... dans trois jours !"
+    ],
+    "5": [
+      "Le scarabée fait de la muscu !"
+    ],
+    "6": [
+      "Le papillon a mis ses plus belles ailes !"
+    ]
+  },
+  "fill": [
+    "Ça grouille de partout !",
+    "Allez, encore une fusion !",
+    "Regarde celle-là !",
+    "Ça chatouille !",
+    "Qui a mangé ma feuille ?",
+    "Toutes les petites bêtes dans le pot !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention, ça pique !",
+    "Encore une petite fourmi !",
+    "Le pot déborde !",
+    "Trop mignonnes ces bestioles !",
+    "Hop, fusion !",
+    "Champion des petites bêtes, c'est toi !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [
+      130,
+      230,
+      215
+    ],
+    "stripe": [
+      195,
+      248,
+      238
+    ],
+    "inner": [
+      255,
+      255,
+      250
+    ],
+    "inner_edge": [
+      30,
+      130,
+      115
+    ],
+    "neon": [
+      [
+        200,
+        60,
+        50
+      ],
+      [
+        235,
+        70,
+        70
+      ],
+      [
+        120,
+        200,
+        70
+      ],
+      [
+        250,
+        190,
+        30
+      ],
+      [
+        190,
+        140,
+        90
+      ],
+      [
+        40,
+        140,
+        120
+      ],
+      [
+        220,
+        100,
+        220
+      ],
+      [
+        250,
+        220,
+        60
+      ]
+    ]
+  },
+  "pattern": "spiral",
+  "voice": {
+    "engine": "mb-fr1",
+    "pitch": 58,
+    "speed": 176
+  },
+  "music": {
+    "bpm": 118,
+    "chords": [
+      [
+        60,
+        64,
+        67,
+        72
+      ],
+      [
+        65,
+        69,
+        72,
+        77
+      ],
+      [
+        62,
+        65,
+        69,
+        74
+      ],
+      [
+        67,
+        71,
+        74,
+        79
+      ]
+    ]
+  },
+  "sfx_reveal": {
+    "2": [
+      "pew"
+    ],
+    "3": [
+      "squeak:1.6"
+    ],
+    "4": [
+      "sad_trombone"
+    ],
+    "5": [
+      "vine_boom"
+    ],
+    "6": [
+      "slide_whistle:1"
+    ],
+    "7": []
+  },
+  "seed_range": [
+    520,
+    550
+  ],
+  "post": {
+    "caption": "De la fourmi à la super luciole 🐜✨ Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #insectes #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la SUPER LUCIOLE 🐜✨",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": [
+      "insectes",
+      "jeu de fusion",
+      "brainrot",
+      "satisfying"
+    ]
+  }
+}
