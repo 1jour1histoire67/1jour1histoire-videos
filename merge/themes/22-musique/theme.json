@@ -1,0 +1,184 @@
+{
+  "slug": "musique_merge_22",
+  "episode": 22,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "TUBE FINAL !",
+  "hook_voice": "Devine ce que devient cette petite note de musique !",
+  "twist_title": "UN BOUCHON GÉANT !",
+  "twist_boom": "CHUUUT !",
+  "twist_voice": [
+    "Oh non ! Le voisin lance un bouchon d'oreille géant !",
+    "Plus personne n'entend rien, tout le monde danse en silence !",
+    "Ouf, il a rebondi par la fenêtre ! On remonte le son !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Boule disco royale !",
+  "extra": {
+    "2": [
+      "Les maracas font chiki chiki !"
+    ],
+    "3": [
+      "Le tambour fait boum boum !"
+    ],
+    "4": [
+      "La trompette réveille tout le quartier !"
+    ],
+    "5": [
+      "La guitare fait un solo de folie !"
+    ],
+    "6": [
+      "Le piano joue avec ses dents !"
+    ]
+  },
+  "fill": [
+    "Ça swingue là-dedans !",
+    "Allez, encore une fusion !",
+    "Regarde celle-là !",
+    "Monte le son !",
+    "Qui a volé mon micro ?",
+    "Toutes les notes dans le pot !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention, ça fait du bruit !",
+    "Encore une petite note !",
+    "Le pot déborde !",
+    "Quel concert de folie !",
+    "Hop, fusion !",
+    "Champion de la musique, c'est toi !"
+  ],
+  "say_replace": {
+    "chiki chiki": "tchiki tchiki"
+  },
+  "colors": {
+    "base": [
+      255,
+      165,
+      200
+    ],
+    "stripe": [
+      255,
+      210,
+      230
+    ],
+    "inner": [
+      255,
+      252,
+      250
+    ],
+    "inner_edge": [
+      170,
+      50,
+      110
+    ],
+    "neon": [
+      [
+        90,
+        90,
+        230
+      ],
+      [
+        250,
+        200,
+        40
+      ],
+      [
+        60,
+        190,
+        110
+      ],
+      [
+        230,
+        70,
+        70
+      ],
+      [
+        250,
+        150,
+        40
+      ],
+      [
+        190,
+        110,
+        60
+      ],
+      [
+        40,
+        40,
+        60
+      ],
+      [
+        150,
+        80,
+        230
+      ]
+    ]
+  },
+  "pattern": "stripes",
+  "voice": {
+    "engine": "mb-fr4",
+    "pitch": 66,
+    "speed": 170
+  },
+  "music": {
+    "bpm": 128,
+    "chords": [
+      [
+        57,
+        60,
+        64,
+        69
+      ],
+      [
+        53,
+        57,
+        60,
+        65
+      ],
+      [
+        60,
+        64,
+        67,
+        72
+      ],
+      [
+        55,
+        59,
+        62,
+        67
+      ]
+    ]
+  },
+  "sfx_reveal": {
+    "2": [
+      "squeak:1.8"
+    ],
+    "3": [
+      "drumroll"
+    ],
+    "4": [
+      "airhorn"
+    ],
+    "5": [
+      "record_scratch"
+    ],
+    "6": [
+      "ding"
+    ],
+    "7": []
+  },
+  "seed_range": [
+    550,
+    580
+  ],
+  "post": {
+    "caption": "De la petite note à la boule disco royale 🎵🪩 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #musique #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la BOULE DISCO ROYALE 🎵🪩",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": [
+      "musique",
+      "jeu de fusion",
+      "brainrot",
+      "satisfying"
+    ]
+  }
+}

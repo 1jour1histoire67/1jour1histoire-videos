@@ -18,6 +18,7 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **JARDIN** (ép. 19) : Graine → Pousse → Fleur → Tournesol → Cactus → Buisson → Arbre → ARBRE MAGIQUE. Rebondissement : UNE TONDEUSE ! Bruitages : pew, boing, vine_boom.
 - [x] **HIVER** (ép. 20) : Flocon → Glaçon → Boule de neige → Bonhomme de neige → Pingouin → Igloo → Ours polaire → YÉTI ROYAL. Rebondissement : UN RADIATEUR ! Bruitages : squeak, clown_honk, slide_whistle, howl, airhorn3.
 - [x] **PETITES BÊTES** (ép. 21) : Fourmi → Coccinelle → Chenille → Abeille → Escargot → Scarabée → Papillon → SUPER LUCIOLE. Rebondissement : UN ASPIRATEUR ! Bruitages : pew, squeak, sad_trombone, vine_boom, slide_whistle.
+- [x] **MUSIQUE** (ép. 22) : Note → Grelot → Maracas → Tambour → Trompette → Guitare → Piano → BOULE DISCO ROYALE. Rebondissement : UN BOUCHON GÉANT ! (bouchon d'oreille). Bruitages : squeak, drumroll, airhorn, record_scratch, ding.
 
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
