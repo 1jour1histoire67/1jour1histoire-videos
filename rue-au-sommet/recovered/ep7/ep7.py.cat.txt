@@ -1,0 +1,382 @@
+  377 ep7.py
+  246 scenes7.py
+  160 audio.py
+  783 total
+#!/usr/bin/env python3
+"""Episode 7: Bollaert. Lens, Kael Novak and the ball bag."""
+import json, math, os, random, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+for p in ('ep', 'ep2', 'ep3', 'ep4'):
+    sys.path.insert(0, os.path.join(HERE, '..', p))
+import ep, subs, ep3, ep4
+from ep import (W, H, FPS, F8, F16, F24, F32, NAVY, NAVY2, NAVY3, WHITE, GREY, DARK, GOLD, CORAL, MINT,
+                SKIN, HAIR, GRASS1, GRASS2, txt, words, player, ball, gold_ball, checker, wrap_bubble, blocks,
+                stadium, ev, width, PAPY, FERRAND)
+from ep3 import scoreboard, clock, arrow, gray, ease, TIM, OPP, MATE, word_times
+from ep4 import contract, pen, phone, office, panel, DIRECTOR
+from PIL import Image, ImageDraw
+
+COACH = dict(kit=(30, 34, 50), shorts=(30, 34, 50), skin=(214, 166, 130), hair=(60, 50, 44), leg=(30, 34, 50))
+EP_N = 7
+V = json.load(open(os.path.join(HERE, 'vo.json')))
+LN = {l['k']: l for l in V['lines']}
+def G(k): return LN[k]['start']
+def SP(k, i):
+    s = LN[k]['speech']; return s[min(i, len(s) - 1)][0]
+def END(k): return LN[k]['speech'][-1][1]
+
+GROUPS = [('s1', ['l1']), ('s2', ['l2', 'l3', 'l4', 'l5']), ('s3', ['l6', 'l7', 'l8', 'l9']), ('s4', ['l10', 'l11', 'l12', 'l13', 'l14']), ('s5', ['l15', 'l16']), ('s6', ['l17', 'l18', 'l19', 'l20', 'l21', 'l22'])]
+TOTAL = round(V['end'] + .75, 2)
+STARTS = [0] + [round(G(ls[0]) - .2, 3) for _, ls in GROUPS[1:]]
+SCN = []
+for i, (n, ls) in enumerate(GROUPS):
+    b = STARTS[i + 1] if i + 1 < len(GROUPS) else TOTAL
+    SCN.append((n, STARTS[i], b - STARTS[i]))
+STRONG = {'l1', 'l2', 'l7', 'l11', 'l12', 'l19', 'l20'}
+
+def header(d):
+    txt(d, 135, 44, f'ÉP. {EP_N} · DE LA RUE AU SOMMET', F8, GOLD)
+
+def rain(im, t, k=1.0, col=(150, 170, 220)):
+    d = ImageDraw.Draw(im)
+    rnd = random.Random(7)
+    for i in range(int(90 * k)):
+        x0 = rnd.randrange(W + 60); sp = rnd.uniform(380, 560); ph = rnd.random()
+        y = ((t * sp + ph * H) % (H + 40)) - 20
+        x = (x0 - (t * sp * .25)) % (W + 60) - 30
+        d.line([x, y, x - 3, y + 9], fill=col)
+    return im
+
+def bench(d, x, y, w=150):
+    d.rectangle([x, y - 40, x + w, y - 36], fill=(120, 130, 160))          # roof
+    d.rectangle([x, y - 36, x + 3, y], fill=(120, 130, 160)); d.rectangle([x + w - 3, y - 36, x + w, y], fill=(120, 130, 160))
+    d.rectangle([x + 6, y - 12, x + w - 6, y - 8], fill=(60, 66, 96))
+
+def night_pitch(d, t):
+    d.rectangle([0, 0, W, H], fill=(8, 10, 24))
+    for k in range(0, W, 7):
+        d.rectangle([k, 150 + (k * 7) % 9, k + 3, 154 + (k * 7) % 9], fill=(60, 64, 90))
+    for yy in range(0, 20):
+        d.rectangle([0, 200 + yy * 14, W, 213 + yy * 14], fill=(24, 74, 48) if yy % 2 else (20, 64, 42))
+    for x in (30, 240):
+        d.rectangle([x - 2, 70, x + 2, 150], fill=(90, 90, 110))
+        d.rectangle([x - 10, 62, x + 10, 70], fill=(255, 250, 220))
+
+# ---- extra helpers ------------------------------------------------------------------
+from ep import YANIS, jersey
+RED, YEL = (220, 40, 40), (250, 210, 40)
+TIM_L = dict(kit=RED, shorts=YEL)
+NOVAK = dict(kit=RED, shorts=YEL, skin=(232, 190, 160), hair=(236, 214, 120))
+MATES = [dict(kit=RED, shorts=YEL, skin=s, hair=h) for s, h in (((110, 72, 50), DARK), ((214, 166, 130), (90, 60, 40)), ((150, 104, 76), DARK), ((236, 190, 150), (60, 40, 30)))]
+
+def red_crowd(d, y0=150, y1=268):
+    for row in range(y0, y1, 9):
+        for x in range(0, W, 6):
+            if (x * 7 + row) % 11 < 9:
+                d.rectangle([x, row + (x % 3), x + 3, row + 4 + (x % 3)], fill=RED if (x // 6 + row // 9) % 3 else YEL)
+
+def locker_room(d):
+    d.rectangle([0, 0, W, H], fill=(40, 44, 58))
+    d.rectangle([0, 300, W, H], fill=(70, 74, 84))
+    for i in range(6):
+        x = 6 + i * 44
+        d.rectangle([x, 120, x + 38, 280], fill=(150, 30, 34))
+        d.rectangle([x + 4, 128, x + 34, 200], fill=(120, 24, 28))
+        d.rectangle([x + 16, 210, x + 22, 214], fill=YEL)
+    d.rectangle([0, 280, W, 300], fill=(110, 80, 50))          # bench along the lockers
+
+def ball_bag(d, x, y):
+    d.ellipse([x - 22, y - 26, x + 22, y + 6], fill=(30, 30, 40))
+    for i, (bx, by) in enumerate(((-10, -14), (6, -16), (-2, -6), (12, -4), (-14, -2))):
+        ball(d, x + bx, y + by)
+
+# ---- s1: hook ----------------------------------------------------------------------
+def hook_image(gt):
+    im, d = stadium(gt, hype=1)
+    red_crowd(d)
+    header(d)
+    d.rectangle([0, 66, W, 140], fill=DARK)
+    txt(d, 135, 74, '40 000', F24, YEL, sh=DARK)
+    if gt >= SP('l1', 1): txt(d, 135, 110, 'ET PERSONNE POUR LUI.', F8, WHITE, sh=DARK)
+    else: txt(d, 135, 110, 'QUI CHANTENT', F8, WHITE, sh=DARK)
+    player(d, 135, 330, 'idle', 0, s=2, **TIM_L)
+    return im
+
+def s1(gt):
+    return hook_image(gt)
+
+# ---- s2: vote, signing, joy, the pace ------------------------------------------------
+def shirt(d, cx, cy, body, trim):
+    d.polygon([(cx - 9, cy - 12), (cx + 9, cy - 12), (cx + 17, cy - 5), (cx + 12, cy + 1), (cx + 9, cy - 1),
+               (cx + 9, cy + 14), (cx - 9, cy + 14), (cx - 9, cy - 1), (cx - 12, cy + 1), (cx - 17, cy - 5)], fill=body)
+    d.rectangle([cx - 4, cy - 12, cx + 4, cy - 10], fill=trim)
+
+def s2(gt):
+    t2, t3, t4, t5 = (G(k) for k in ('l2', 'l3', 'l4', 'l5'))
+    if gt < t3 - .1:
+        im = checker(gt); d = ImageDraw.Draw(im); header(d)
+        words(d, [[('VOUS', WHITE), ('AVEZ', WHITE), ('VOTÉ', WHITE)]], 74, gt, SP('l2', 1), .12, 0)
+        hit = SP('l2', 2)
+        if gt >= hit:
+            ev('hit', hit); txt(d, 135, 112, 'LENS.', F32, YEL)
+        panel(d, 22, 186, 'LENS', YEL, gt >= hit, lambda dd, cx, cy: shirt(dd, cx, cy, RED, YEL))
+        panel(d, 138, 186, 'AMIENS', WHITE, False, lambda dd, cx, cy: shirt(dd, cx, cy, WHITE, DARK))
+        if gt >= hit:
+            d.line([142, 222, 244, 222], fill=CORAL, width=3)
+            txt(d, 135, 286, 'MERCI POUR VOS VOTES', F8, MINT)
+        return im
+    if gt < t4 - .1:
+        im = Image.new('RGB', (W, H), (60, 14, 18)); d = ImageDraw.Draw(im); header(d)
+        jersey(d, 135, 170, RED, YEL, 27)
+        items = [('8 MILLIONS €', GOLD), ('20 ANS', WHITE), ('LIGUE 1', YEL)]
+        for i, (s, c) in enumerate(items):
+            ti = SP('l3', i)
+            if gt >= ti:
+                ev('ding', ti)
+                d.rectangle([30, 250 + i * 26, 240, 272 + i * 26], fill=DARK)
+                txt(d, 135, 254 + i * 26, s, F16, c, sh=DARK)
+        txt(d, 135, 80, 'VASSEUR SIGNE À LENS', F8, YEL)
+        return im
+    if gt < t5 - .1:
+        im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, 134, H], fill=(46, 38, 32)); d.rectangle([136, 0, W, H], fill=(24, 34, 56))
+        header(d)
+        txt(d, 67, 80, 'PAPY JO', F8, GOLD, sh=(46, 38, 32))
+        player(d, 67, 300, 'idle', 0, s=3, **PAPY)
+        y = 240 + int(((gt - t4) * 16) % 14)
+        d.rectangle([60, y, 61, y + 2], fill=(120, 180, 240))
+        if gt >= SP('l4', 1):
+            txt(d, 203, 80, 'YANIS', F8, MINT, sh=(24, 34, 56))
+            player(d, 203, 300, 'jump' if int(gt * 4) % 2 else 'cheer', 0, s=3, **YANIS)
+            txt(d, 203, 120, 'OUAIIIS !', F8, WHITE, sh=(24, 34, 56))
+        return im
+    im, d = stadium(gt, hype=.4); header(d)
+    d.rectangle([0, 66, W, 130], fill=DARK)
+    txt(d, 135, 76, 'LA LIGUE 1', F24, YEL, sh=DARK)
+    if gt >= SP('l5', 1): txt(d, 135, 108, 'PLUS VITE. PLUS FORT.', F8, WHITE, sh=DARK)
+    for i in range(5):                                         # speed lines
+        y = 280 + i * 10
+        x = int((gt * 600 + i * 70) % (W + 80)) - 40
+        d.line([x, y, x + 40, y], fill=WHITE)
+    k = (gt * 2) % 1
+    ball(d, int(-10 + 290 * k), 318)
+    player(d, 120, 330, 'run', int(gt * 8), s=2, **TIM_L)
+    player(d, 200, 330, 'run', int(gt * 12), s=2, flip=True, **MATES[0])
+    return im
+
+# ---- s3: locker room, Novak ---------------------------------------------------------
+def s3(gt):
+    t6, t7, t8, t9 = (G(k) for k in ('l6', 'l7', 'l8', 'l9'))
+    im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im); locker_room(d); header(d)
+    for i, m in enumerate(MATES):
+        player(d, 30 + i * 40 + (20 if i > 1 else 0), 300, 'idle', 0, s=2, **m)
+    if gt < t7 - .1:
+        k = ease((gt - t6) / 1.2)
+        player(d, int(290 - 60 * k), 330, 'run' if k < 1 else 'idle', int(gt * 6), s=2, flip=True, **TIM_L)
+        d.rectangle([0, 66, W, 100], fill=DARK)
+        txt(d, 135, 76, 'LE PREMIER JOUR', F16, WHITE, sh=DARK)
+        return im
+    player(d, 230, 330, 'idle', 0, s=2, flip=True, **TIM_L)
+    player(d, 150, 312, 'idle', 0, s=3, **NOVAK)
+    if gt < t8 - .1:
+        d.rectangle([140, 238, 160, 244], fill=DARK)               # narrow eyes band
+        txt(d, 150, 210, '!', F16, CORAL)
+        d.rectangle([0, 66, W, 100], fill=DARK)
+        txt(d, 135, 76, 'UN JOUEUR LE FIXE.', F8, CORAL, sh=DARK)
+        return im
+    k = ease((gt - t8) / .25)
+    x = int((1 - k) * -260)
+    d.rectangle([20 + x, 70, 250 + x, 160], fill=NAVY3)
+    d.rectangle([20 + x, 70, 250 + x, 72], fill=YEL)
+    player(d, 56 + x, 152, 'idle', 0, s=3, **NOVAK)
+    txt(d, 96 + x, 86, 'KAEL', F16, YEL, left=True)
+    txt(d, 96 + x, 106, 'NOVAK', F16, YEL, left=True)
+    txt(d, 96 + x, 132, 'LA STAR', F8, WHITE, left=True)
+    ev('msg', t8)
+    if gt >= t9:
+        ev('hit', t9)
+        d.rectangle([60, 176, 210, 206], fill=DARK)
+        txt(d, 135, 184, '24 BUTS', F16, GOLD, sh=DARK)
+    return im
+
+# ---- s4: the ball bag ---------------------------------------------------------------
+def s4(gt):
+    t10, t11, t12, t13, t14 = (G(k) for k in ('l10', 'l11', 'l12', 'l13', 'l14'))
+    im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im); locker_room(d); header(d)
+    laugh = t12 <= gt < t13 - .1
+    for i, m in enumerate(MATES):
+        player(d, 30 + i * 40 + (20 if i > 1 else 0), 300, 'cheer' if laugh and int(gt * 6 + i) % 2 else 'idle', 0, s=2, **m)
+    player(d, 110, 330, 'idle', 0, s=2, **NOVAK)
+    player(d, 200, 330, 'idle', 0, s=2, flip=True, **TIM_L)
+    if gt >= SP('l10', 0) + .4:
+        ball_bag(d, 160, 330)
+        ev('tap', SP('l10', 0) + .4)
+    if gt >= SP('l10', 1):
+        d.rectangle([94, 300, 126, 302], fill=DARK)               # grin
+    if t11 <= gt < t12 - .1:
+        wrap_bubble(d, 20, 86, ['ICI, LE', 'NOUVEAU PORTE', 'LE MATÉRIEL.'], F16, fill=YEL)
+    if laugh:
+        for i in range(6):
+            x = 20 + i * 42; y = 120 + int(((gt - t12) * 40 + i * 9) % 60)
+            txt(d, x + 10, y, 'HA', F8, WHITE)
+        ev('hit', t12)
+    if t13 <= gt < t14 - .1:
+        for i in range(4):                                     # every eye on him
+            x = 30 + i * 40 + (20 if i > 1 else 0)
+            d.rectangle([x - 6, 248, x - 3, 250], fill=WHITE); d.rectangle([x + 2, 248, x + 5, 250], fill=WHITE)
+        d.rectangle([0, 66, W, 100], fill=DARK)
+        txt(d, 135, 76, 'TOUT LE MONDE LE REGARDE.', F8, CORAL, sh=DARK)
+    if gt >= t14:
+        d.rectangle([96, 286, 124, 292], fill=RED)               # arms crossed
+        d.rectangle([0, 66, W, 100], fill=DARK)
+        txt(d, 135, 76, 'NOVAK ATTEND.', F16, YEL, sh=DARK)
+    return im
+
+# ---- s5: hot ears, memories -----------------------------------------------------------
+def s5(gt):
+    t15, t16 = G('l15'), G('l16')
+    if gt < t16 - .1:
+        im = Image.new('RGB', (W, H), (30, 16, 20)); d = ImageDraw.Draw(im); header(d)
+        player(d, 135, 340, 'idle', 0, s=5, **TIM_L)
+        if int(gt * 6) % 2:
+            d.rectangle([108, 200, 114, 214], fill=(255, 60, 60)); d.rectangle([156, 200, 162, 214], fill=(255, 60, 60))
+        d.rectangle([0, 66, W, 100], fill=DARK)
+        txt(d, 135, 76, 'SES OREILLES CHAUFFENT.', F8, CORAL, sh=DARK)
+        return im
+    base = Image.new('RGB', (W, H)); d = ImageDraw.Draw(base)
+    if gt < SP('l16', 1):
+        ep3.room(d, dark=True)
+        txt(d, 135, 120, 'CHAMBRE 12', F16, WHITE)
+        player(d, 64, 290, 'idle', 0, s=2, **TIM)
+    else:
+        night = Image.new('RGB', (W, H), (8, 10, 24)); base.paste(night); d = ImageDraw.Draw(base)
+        d.rectangle([40, 290, 230, 294], fill=(120, 130, 160))
+        player(d, 135, 326, 'idle', 0, s=2, **TIM)
+        txt(d, 135, 120, 'LES MOIS SUR LE BANC', F8, WHITE)
+    im = gray(base, .8); d = ImageDraw.Draw(im); header(d)
+    return im
+
+# ---- s6: the choice, vote, loop -------------------------------------------------------
+def talk_icon(d, cx, cy):
+    d.rectangle([cx - 16, cy - 12, cx + 16, cy + 6], fill=WHITE)
+    d.polygon([(cx - 8, cy + 6), (cx - 2, cy + 6), (cx - 10, cy + 14)], fill=WHITE)
+    txt(d, cx, cy - 7, '!', F8, CORAL, sh=WHITE)
+
+def bag_icon(d, cx, cy):
+    d.ellipse([cx - 16, cy - 10, cx + 16, cy + 14], fill=(30, 30, 40), outline=WHITE)
+    ball(d, cx - 5, cy - 2); ball(d, cx + 6, cy)
+
+def s6(gt):
+    t17, t18, t19, t20, t21, t22 = (G(k) for k in ('l17', 'l18', 'l19', 'l20', 'l21', 'l22'))
+    loop_at = END('l22') + .2
+    if gt >= loop_at:
+        im = hook_image(.6)
+        k = (gt - loop_at) / max(.1, TOTAL - loop_at)
+        if k < .35: blocks(im, 1 - k / .35)
+        return im
+    im = checker(gt); d = ImageDraw.Draw(im); header(d)
+    if gt < t20 - .1:
+        rep = gt < t18 - .1
+        panel(d, 22, 150, 'RÉPONDRE', CORAL, rep or gt >= t19, talk_icon)
+        panel(d, 138, 150, 'SE TAIRE', MINT, (not rep) or gt >= t19, bag_icon)
+        if gt < t19 - .1:
+            if rep:
+                txt(d, 135, 80, 'SE FAIRE RESPECTER', F8, CORAL); txt(d, 135, 100, 'DÈS LE 1ER JOUR', F8, WHITE)
+            else:
+                txt(d, 135, 80, 'PRENDRE LE SAC', F8, MINT); txt(d, 135, 100, 'RÉPONDRE SUR LE TERRAIN', F8, WHITE)
+        else:
+            ev('hit', t19)
+            d.rectangle([0, 70, W, 120], fill=DARK)
+            txt(d, 135, 78, 'CE VESTIAIRE', F16, WHITE, sh=DARK)
+            txt(d, 135, 100, "N'OUBLIE RIEN.", F16, CORAL, sh=DARK)
+        return im
+    words(d, [[('RÉPONDRE', CORAL)], [('OU', GREY), ('SE', MINT), ('TAIRE', MINT), ('?', WHITE)]], 74, gt, t20, .18, 0, f=F16)
+    pick = int((gt - t20) * 1.4) % 2 == 0
+    panel(d, 22, 150, 'RÉPONDRE', CORAL, pick or gt > t21, talk_icon)
+    panel(d, 138, 150, 'SE TAIRE', MINT, (not pick) or gt > t21, bag_icon)
+    if gt >= t21:
+        d.rectangle([20, 244, 250, 278], fill=WHITE)
+        d.rectangle([28, 250, 50, 272], fill=GOLD)
+        word = 'RÉPONDRE' if int((gt - t21) / 1.6) % 2 == 0 else 'SE TAIRE'
+        n = max(0, min(len(word), int(((gt - t21) % 1.6) / .11)))
+        for i in range(len(word)): ev('key', round(t21 + i * .11, 3))
+        txt(d, 58, 255, word[:n], F16, DARK, sh=WHITE, left=True)
+    if gt >= t22:
+        ev('msg', t22)
+        txt(d, 135, 296, f"LE VOTE DÉCIDE DE L'ÉP. {EP_N + 1}", F8, GOLD)
+    return im
+
+FUNCS = {'s1': s1, 's2': s2, 's3': s3, 's4': s4, 's5': s5, 's6': s6}
+
+CAPTION_FIX = {'Quarante mille': '40 000', 'Huit millions': '8 millions', 'Vingt ans': '20 ans', 'Vingt-quatre': '24', 'chambre douze': 'chambre 12', 'épisode huit': 'épisode 8'}
+
+def build_track(max_chars=14, max_words=3):
+    out = []
+    for l in V['lines']:
+        cap = l['text'].replace('«', '').replace('»', '')
+        for a, b in CAPTION_FIX.items(): cap = cap.replace(a, b)
+        wt_ = word_times(cap, l['speech'])
+        line_end = l['speech'][-1][1] + .25
+        cur = []
+        for w, t in wt_:
+            cand = ' '.join(x for x, _ in cur + [(w, 0)])
+            if cur and (len(cand) > max_chars or len(cur) >= max_words or cur[-1][0][-1] in '.,:?!…'):
+                out.append([cur[0][1], None, cur]); cur = []
+            cur.append((w, t))
+        if cur: out.append([cur[0][1], None, cur])
+        out[-1][1] = line_end
+    for i in range(len(out) - 1):
+        if out[i][1] is None: out[i][1] = out[i + 1][0]
+        out[i][1] = min(out[i][1], out[i + 1][0])
+    return [(a, b, ws) for a, b, ws in out]
+TRACK = build_track()
+
+def punch(im, gt):
+    amt = 0
+    for k, l in LN.items():
+        dt = gt - l['start']
+        if k in STRONG: ev('hit', l['start'])
+        if 0 <= dt < .24: amt = max(amt, (.08 if k in STRONG else .025) * (1 - dt / .24))
+    if amt > .002:
+        w, h = int(W / (1 + amt)), int(H / (1 + amt)); x, y = (W - w) // 2, (H - h) // 2
+        im = im.crop((x, y, x + w, y + h)).resize((W, H), Image.NEAREST)
+    return im
+
+def frame_at(gt):
+    for n, a, dur in SCN:
+        if gt < a + dur: break
+    t = gt - a
+    im = FUNCS[n](gt)
+    if n != 's1': ev('whoosh', a)
+    im = punch(im, gt)
+    if t < .25 and n != 's1': blocks(im, 1 - t / .25)
+    elif t > dur - .15 and n != 's6': blocks(im, (t - dur + .15) / .15)
+    if gt < V['end'] + .1:
+        im = subs.draw(im, gt, TRACK, txt, F16, WHITE, GOLD, DARK, y=356)
+    return im
+
+def render():
+    out = os.path.join(HERE, 'video.mp4')
+    p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                          '-vf', 'scale=1080:1920:flags=neighbor,format=yuv420p', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
+                          '-pix_fmt', 'yuv420p', '-r', str(FPS), out], stdin=subprocess.PIPE)
+    ep.events.clear()
+    for i in range(round(TOTAL * FPS)):
+        p.stdin.write(frame_at(i / FPS).tobytes())
+    p.stdin.close()
+    if p.wait() != 0: sys.exit('ffmpeg failed')
+    json.dump({'events': sorted(ep.events), 'dur': TOTAL, 'marks': [[n, d] for n, a, d in SCN]}, open(os.path.join(HERE, 'events.json'), 'w'))
+    print('duration', TOTAL)
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'preview':
+        ims = [frame_at(float(x)) for x in sys.argv[3:]]
+        cols = min(len(ims), 6); rows = math.ceil(len(ims) / cols)
+        sheet = Image.new('RGB', (cols * (W + 6), rows * (H + 6)), (60, 60, 60))
+        for i, im in enumerate(ims):
+            sheet.paste(im, ((i % cols) * (W + 6), (i // cols) * (H + 6)))
+        sheet.save(sys.argv[2])
+        print('total', TOTAL, [(n, round(a, 2), round(d, 2)) for n, a, d in SCN])
+    else:
+        render()
+Shell cwd was reset to /home/claude

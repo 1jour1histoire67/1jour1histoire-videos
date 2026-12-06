@@ -1,0 +1,161 @@
+ep/ep.py:6:ROOT = os.path.dirname(os.path.abspath(__file__))
+ep/ep.py:7:FONT = os.path.join(ROOT, '..', 'font', 'ps2p.ttf')
+ep/ep.py:11:NAVY = (11, 16, 38); NAVY2 = (17, 25, 56); NAVY3 = (24, 35, 74)
+ep/ep.py:12:WHITE = (240, 244, 255); GREY = (120, 132, 170); DARK = (6, 8, 20)
+ep/ep.py:13:GOLD = (255, 200, 61); CORAL = (255, 92, 88); MINT = (96, 236, 170)
+ep/ep.py:14:PURPLE = (124, 84, 214); SKIN = (214, 150, 104); HAIR = (46, 28, 22)
+ep/ep.py:17:VO = json.load(open(os.path.join(ROOT, 'vo.json')))
+ep/ep.py:18:def T(sc, k):
+ep/ep.py:22:def ev(name, t):
+ep/ep.py:26:PLAIN = str.maketrans('ÉÈÀÎÊ', 'EEAIE')
+ep/ep.py:27:def width(s, f):
+ep/ep.py:30:def txt(d, cx, y, s, f=F8, fill=WHITE, sh=None, left=False):
+ep/ep.py:51:def words(d, lines, y, t, start, per, offset, f=F16, lh=None, cx=135):
+ep/ep.py:67:def header(d):
+ep/ep.py:71:def player(d, x, y, pose='idle', fr=0, kit=CORAL, s=2, flip=False, shorts=None, skin=SKIN, hair=HAIR, leg=None, hand=None):
+ep/ep.py:105:def ball(d, x, y, c=WHITE):
+ep/ep.py:110:def gold_ball(d, x, y, t):
+ep/ep.py:119:def shield(d, cx, y, c1, c2, letter):
+ep/ep.py:129:def jersey(d, cx, y, body, trim, n, dim=False):
+ep/ep.py:140:def make_checker():
+ep/ep.py:148:CHECK = make_checker()
+ep/ep.py:150:def checker(t):
+ep/ep.py:154:def sky(seed):
+ep/ep.py:173:def _street():
+ep/ep.py:187:def lamp_glow(img):
+ep/ep.py:195:CROWD = []
+ep/ep.py:201:def stadium(t, hype=0.0):
+ep/ep.py:219:def goal(d, shake=0):
+ep/ep.py:229:def s1(t, o):
+ep/ep.py:250:def s2(t, o):
+ep/ep.py:278:def s3(t, o):
+ep/ep.py:319:PAPY = dict(kit=(128, 94, 64), shorts=(60, 64, 90), skin=(222, 170, 132), hair=(206, 208, 214), leg=(60, 64, 90))
+ep/ep.py:320:YANIS = dict(kit=(62, 186, 128), shorts=(30, 36, 60), skin=(128, 84, 56), hair=DARK, hand=WHITE)
+ep/ep.py:321:FERRAND = dict(kit=(44, 48, 76), shorts=(44, 48, 76), skin=(226, 176, 140), hair=(92, 60, 40), leg=(36, 40, 62))
+ep/ep.py:323:def card(d, y, sprite, name, role, line, t, t0, side):
+ep/ep.py:336:def sc(t, o):
+ep/ep.py:345:SPARSE = [(30 + i * 19 % 196, 212 + i * 7 % 66, c) for i, c in enumerate([CORAL, WHITE, GOLD, MINT, CORAL, WHITE, (90, 110, 180), GOLD, WHITE, CORAL])]
+ep/ep.py:346:def s4(t, o):
+ep/ep.py:372:def wrap_bubble(d, x, y, lines, f=F8, fill=WHITE, ink=DARK, w=None):
+ep/ep.py:383:def s5(t, o):
+ep/ep.py:413:def s6(t, o):
+ep/ep.py:439:def s7(t, o):
+ep/ep.py:477:SCENES = [(n, f, VO[n]['dur']) for n, f in [('s1', s1), ('s2', s2), ('sc', sc), ('s3', s3), ('s4', s4), ('s5', s5), ('s6', s6), ('s7', s7)]]
+ep/ep.py:480:CELLS = [(x, y) for y in range(0, H, 18) for x in range(0, W, 18)]
+ep/ep.py:483:def blocks(im, k):
+ep/ep.py:488:STRONG = {'a', 'c', 'i', 'k', 'n', 's', 'u', 'x', 'z'}
+ep/ep.py:489:def punch(im, name, t, off):
+ep/ep.py:503:def frame(i, sc, off, dur):
+ep/ep.py:513:def scene_at(gt):
+ep/ep.py:521:def render(name, fn, dur, off):
+ep3/ep3.py:4:HERE = os.path.dirname(os.path.abspath(__file__))
+ep3/ep3.py:13:INES = dict(kit=(30, 30, 40), shorts=(30, 30, 40), skin=(196, 140, 100), hair=(40, 24, 20), leg=(30, 30, 40))
+ep3/ep3.py:14:TIM = dict(kit=WHITE, shorts=(30, 30, 40))                      # Amiens U19
+ep3/ep3.py:15:MATE = dict(kit=WHITE, shorts=(30, 30, 40), skin=(110, 72, 50), hair=DARK)
+ep3/ep3.py:16:OPP = dict(kit=(60, 110, 230), shorts=WHITE, skin=(236, 190, 150), hair=(120, 80, 40))
+ep3/ep3.py:17:SUIT = dict(kit=(44, 48, 76), shorts=(44, 48, 76), skin=(226, 176, 140), hair=(92, 60, 40), leg=(36, 40, 62))
+ep3/ep3.py:19:V = json.load(open(os.path.join(HERE, 'vo3.json')))
+ep3/ep3.py:20:LN = {l['k']: l for l in V['lines']}
+ep3/ep3.py:21:def G(k):
+ep3/ep3.py:23:def SP(k, i):
+ep3/ep3.py:27:def END(k):
+ep3/ep3.py:30:GROUPS = [('s1', ['l1', 'l2']), ('s2', ['l3', 'l4']), ('s3', ['l5', 'l6', 'l7', 'l8']), ('s4', ['l9', 'l10']),
+ep3/ep3.py:33:TOTAL = round(V['end'] + .75, 2)
+ep3/ep3.py:34:STARTS = [0] + [round(G(ls[0]) - .2, 3) for _, ls in GROUPS[1:]]
+ep3/ep3.py:35:SCN = []
+ep3/ep3.py:39:STRONG = {'l1', 'l3', 'l10', 'l15', 'l17', 'l21', 'l23'}
+ep3/ep3.py:41:def header(d):
+ep3/ep3.py:44:def ease(x):
+ep3/ep3.py:48:def scoreboard(d, y, a, b, minute, col=WHITE, flash=False):
+ep3/ep3.py:57:def pitch_top(d, t):
+ep3/ep3.py:72:def room(d, dark=False):
+ep3/ep3.py:88:def clock(d, x, y, text, col=CORAL, blink=False, t=0):
+ep3/ep3.py:93:def panel(d, x0, y0, label, col, active, icon):
+ep3/ep3.py:101:def house(d, cx, cy):
+ep3/ep3.py:106:def arrow(d, cx, cy, col=MINT):
+ep3/ep3.py:110:def dashed(d, a, b, col, k=1.0, step=6):
+ep3/ep3.py:118:def tag(d, cx, y, s, col, ink=DARK):
+ep3/ep3.py:123:def gray(im, k=1.0):
+ep3/ep3.py:128:def hook_image(gt, o=0):
+ep3/ep3.py:154:def s1(gt):
+sed: -e expression #1, char 2: extra characters after command
+201:def stadium(t, hype=0.0):
+202-    im = Image.new('RGB', (W, H), (12, 16, 40))
+203-    dr = ImageDraw.Draw(im)
+204-    dr.rectangle([0, 186, W, 268], fill=(28, 32, 66))
+205-    for x, y, c, p in CROWD:
+206-        hop = 2 if hype and math.sin(t * 22 + p * 9) > 0.2 else 0
+207-        dr.rectangle([x, y - hop, x + 3, y + 3 - hop], fill=SKIN if p > .5 else (150, 104, 76))
+208-        dr.rectangle([x, y + 4 - hop, x + 3, y + 6 - hop], fill=c)
+209-    dr.rectangle([0, 268, W, 276], fill=(230, 60, 60) if int(t * 3) % 2 else (240, 240, 240))
+210-    for yy in range(0, 10):
+211-        dr.rectangle([0, 276 + yy * 22, W, 297 + yy * 22], fill=GRASS1 if yy % 2 else GRASS2)
+212-    for lx in (32, 238):
+213-        dr.rectangle([lx - 12, 150, lx + 12, 158], fill=(70, 76, 110))
+214-        for k in range(-10, 11, 5):
+215-            dr.rectangle([lx + k - 1, 152, lx + k, 156], fill=(255, 250, 220))
+216-        dr.rectangle([lx - 1, 158, lx + 1, 186], fill=(70, 76, 110))
+217-    return im, dr
+218-
+219-def goal(d, shake=0):
+220-    xr = 234
+221-    d.rectangle([xr - 42 + shake, 300, xr - 39 + shake, 372], fill=WHITE)
+222-    d.rectangle([xr - 42 + shake, 300, xr + 8, 303], fill=WHITE)
+223-    for k in range(0, 50, 7):
+224-        d.line([xr - 38 + k + shake, 304, xr - 38 + k, 372], fill=(180, 190, 210))
+225-    for yy in range(304, 372, 8):
+226-        d.line([xr - 38 + shake, yy, xr + 8, yy], fill=(180, 190, 210))
+48:def scoreboard(d, y, a, b, minute, col=WHITE, flash=False):
+49-    d.rectangle([75, y, 195, y + 26], fill=DARK)
+50-    d.rectangle([75, y, 195, y + 2], fill=GOLD)
+51-    txt(d, 98, y + 9, 'AMI', F8, WHITE, sh=DARK)
+52-    sc = f'{a}-{b}'
+53-    if not flash:
+54-        txt(d, 135, y + 7, sc, F16, col, sh=DARK)
+55-    txt(d, 174, y + 9, minute, F8, CORAL, sh=DARK)
+56-
+57-def pitch_top(d, t):
+58-    """top-down-ish pitch for the dilemma, goal at the top"""
+59-    for yy in range(0, 31):
+60-        d.rectangle([0, 130 + yy * 12, W, 141 + yy * 12], fill=GRASS1 if yy % 2 else GRASS2)
+61-    d.rectangle([0, 60, W, 130], fill=(18, 22, 50))
+62-    for x in range(4, W, 7):                                         # crowd strip
+63-        d.rectangle([x, 98 + (x * 7) % 9, x + 3, 102 + (x * 7) % 9], fill=SKIN if x % 3 else (150, 104, 76))
+88:def clock(d, x, y, text, col=CORAL, blink=False, t=0):
+89-    d.rectangle([x - 26, y, x + 26, y + 22], fill=(16, 16, 24))
+90-    if not blink or int(t * 3) % 2:
+91-        txt(d, x, y + 7, text, F8, col, sh=(16, 16, 24))
+92-
+93-def panel(d, x0, y0, label, col, active, icon):
+94-    fill = NAVY3 if active else (20, 24, 48)
+95-    d.rectangle([x0, y0, x0 + 110, y0 + 76], fill=fill)
+96-    if active:
+97-        d.rectangle([x0, y0, x0 + 110, y0 + 3], fill=col)
+98-    icon(d, x0 + 55, y0 + 24)
+99-    txt(d, x0 + 55, y0 + 50, label, F16, col if active else GREY, sh=fill)
+100-
+382:def panel(d, x0, y0, label, col, active, icon):
+383-    fill = NAVY3 if active else (20, 24, 48)
+384-    d.rectangle([x0, y0, x0 + 110, y0 + 76], fill=fill)
+385-    if active: d.rectangle([x0, y0, x0 + 110, y0 + 3], fill=col)
+386-    icon(d, x0 + 55, y0 + 26)
+387-    f = F16 if width(label, F16) <= 100 else F8
+388-    txt(d, x0 + 55, y0 + (50 if f is F16 else 56), label, f, col if active else GREY, sh=fill)
+389-
+390-FUNCS = {'s1': s1, 's2': s2, 's3': s3, 's4': s4, 's5': s5, 's6': s6, 's7': s7}
+391-
+392-def build_track(max_chars=14, max_words=3):
+393-    out = []
+394-    for l in V['lines']:
+71:def player(d, x, y, pose='idle', fr=0, kit=CORAL, s=2, flip=False, shorts=None, skin=SKIN, hair=HAIR, leg=None, hand=None):
+72-    """x = centre, y = feet. Height is 22 units."""
+73-    shorts = shorts or WHITE
+74-    leg = leg or skin
+75-    hand = hand or skin
+76-    top = y - 22 * s
+77-    def R(ax, ay, w, h, c):
+372:def wrap_bubble(d, x, y, lines, f=F8, fill=WHITE, ink=DARK, w=None):
+373-    lh = f.size + 5
+374-    bw = w or max(width(l, f) for l in lines) + 10
+375-    bh = lh * len(lines) + 7
+Shell cwd was reset to /home/claude
