@@ -1,0 +1,182 @@
+{
+  "slug": "noel_merge_24",
+  "episode": 24,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "NOËL FINAL !",
+  "hook_voice": "Devine ce que devient cette petite boule de Noël !",
+  "twist_title": "LE CHAT !",
+  "twist_boom": "MIAOU !",
+  "twist_voice": [
+    "Oh non ! Le chat grimpe dans le sapin !",
+    "Les boules de Noël tombent partout, quelle catastrophe !",
+    "Ouf, il s'est endormi dans un carton ! La fête continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Père Noël géant !",
+  "extra": {
+    "2": [
+      "Le cadeau tremble, qu'est-ce qu'il y a dedans ?"
+    ],
+    "3": [
+      "Le pain d'épices sent trop bon !"
+    ],
+    "4": [
+      "Le lutin a fini d'emballer les jouets !"
+    ],
+    "5": [
+      "Le renne a le nez qui brille !"
+    ],
+    "6": [
+      "Le sapin s'allume de partout !"
+    ]
+  },
+  "fill": [
+    "Ça sent le chocolat chaud !",
+    "Allez, encore une fusion !",
+    "Regarde celui-là !",
+    "C'est bientôt Noël !",
+    "Qui a mangé les biscuits ?",
+    "Tout le monde dans la hotte !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention aux guirlandes !",
+    "Encore un petit cadeau !",
+    "La cheminée déborde !",
+    "Vive le vent d'hiver !",
+    "Hop, fusion !",
+    "Joyeux Noël à toi !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [
+      190,
+      240,
+      175
+    ],
+    "stripe": [
+      235,
+      255,
+      225
+    ],
+    "inner": [
+      255,
+      250,
+      240
+    ],
+    "inner_edge": [
+      30,
+      70,
+      120
+    ],
+    "neon": [
+      [
+        220,
+        40,
+        60
+      ],
+      [
+        30,
+        150,
+        80
+      ],
+      [
+        240,
+        180,
+        20
+      ],
+      [
+        40,
+        120,
+        220
+      ],
+      [
+        230,
+        80,
+        160
+      ],
+      [
+        140,
+        70,
+        210
+      ],
+      [
+        250,
+        120,
+        30
+      ],
+      [
+        20,
+        160,
+        170
+      ]
+    ]
+  },
+  "pattern": "dots",
+  "voice": {
+    "engine": "mb-fr4",
+    "pitch": 64,
+    "speed": 172
+  },
+  "music": {
+    "bpm": 132,
+    "chords": [
+      [
+        53,
+        57,
+        60,
+        65
+      ],
+      [
+        50,
+        53,
+        57,
+        62
+      ],
+      [
+        55,
+        58,
+        62,
+        67
+      ],
+      [
+        48,
+        52,
+        55,
+        60
+      ]
+    ]
+  },
+  "sfx_reveal": {
+    "2": [
+      "ding"
+    ],
+    "3": [
+      "squeak:1.4"
+    ],
+    "4": [
+      "airhorn"
+    ],
+    "5": [
+      "slide_whistle:1"
+    ],
+    "6": [
+      "cheer"
+    ],
+    "7": []
+  },
+  "seed_range": [
+    610,
+    640
+  ],
+  "post": {
+    "caption": "De la petite boule de Noël au Père Noël géant 🎄🎁 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #noel #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le PÈRE NOËL GÉANT 🎄🎁",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": [
+      "noël",
+      "jeu de fusion",
+      "brainrot",
+      "satisfying"
+    ]
+  }
+}
