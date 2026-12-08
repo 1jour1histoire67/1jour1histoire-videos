@@ -1,5 +1,5 @@
 {
-  "next_episode": 25,
+  "next_episode": 26,
   "episodes": [
     {
       "n": 1,
@@ -482,6 +482,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 07/12 (lancée 19:14 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Noël inventé. Rebondissement : LE CHAT ! (grimpe dans le sapin)."
+    },
+    {
+      "n": 25,
+      "slug": "bonbons_merge_25",
+      "date": "2026-12-08",
+      "theme": "Bonbons",
+      "pattern": "checker",
+      "base": [
+        255,
+        236,
+        150
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        640,
+        670
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 08/12 (lancée 20:15 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Bonbons inventé. Rebondissement : BROSSE À DENTS !"
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

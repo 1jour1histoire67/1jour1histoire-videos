@@ -21,6 +21,7 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **MUSIQUE** (ép. 22) : Note → Grelot → Maracas → Tambour → Trompette → Guitare → Piano → BOULE DISCO ROYALE. Rebondissement : UN BOUCHON GÉANT ! (bouchon d'oreille). Bruitages : squeak, drumroll, airhorn, record_scratch, ding.
 - [x] **BALLONS** (ép. 23) : Bille → Balle de ping-pong → Balle de tennis → Ballon de foot → Ballon de basket → Ballon de rugby → Ballon de plage → BALLON SUPRÊME. Rebondissement : UN CACTUS ! Bruitages : pew, cheer, vine_boom, slide_whistle, clown_honk.
 - [x] **NOËL** (ép. 24) : Boule de Noël → Bonbon → Cadeau → Pain d'épices → Lutin → Renne → Sapin → PÈRE NOËL GÉANT. Rebondissement : LE CHAT ! Bruitages : ding, squeak, airhorn, slide_whistle, cheer.
+- [x] **BONBONS** (ép. 25) : Dragée → Bonbon → Sucette → Guimauve → Barbe à papa → Bocal → Distributeur → BONBON ROYAL. Rebondissement : BROSSE À DENTS ! Bruitages : squeak, clown_honk, slide_whistle, ding, airhorn3.
 
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
