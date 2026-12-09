@@ -22,6 +22,7 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **BALLONS** (ép. 23) : Bille → Balle de ping-pong → Balle de tennis → Ballon de foot → Ballon de basket → Ballon de rugby → Ballon de plage → BALLON SUPRÊME. Rebondissement : UN CACTUS ! Bruitages : pew, cheer, vine_boom, slide_whistle, clown_honk.
 - [x] **NOËL** (ép. 24) : Boule de Noël → Bonbon → Cadeau → Pain d'épices → Lutin → Renne → Sapin → PÈRE NOËL GÉANT. Rebondissement : LE CHAT ! Bruitages : ding, squeak, airhorn, slide_whistle, cheer.
 - [x] **BONBONS** (ép. 25) : Dragée → Bonbon → Sucette → Guimauve → Barbe à papa → Bocal → Distributeur → BONBON ROYAL. Rebondissement : BROSSE À DENTS ! Bruitages : squeak, clown_honk, slide_whistle, ding, airhorn3.
+- [x] **PIRATES** (ép. 26) : Pièce d'or → Bouteille à la mer → Perroquet → Boussole → Coffre au trésor → Île → Galion → TRÉSOR GÉANT. Rebondissement : LE KRAKEN ! Bruitages : squeak, ding, vine_boom, slide_whistle, airhorn.
 
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)

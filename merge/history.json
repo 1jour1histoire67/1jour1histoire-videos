@@ -503,6 +503,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 08/12 (lancée 20:15 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Bonbons inventé. Rebondissement : BROSSE À DENTS !"
+    },
+    {
+      "n": 26,
+      "slug": "pirates_merge_26",
+      "date": "2026-12-09",
+      "theme": "Pirates",
+      "pattern": "spiral",
+      "base": [
+        200,
+        190,
+        255
+      ],
+      "voice": "mb-fr4",
+      "seed_range": [
+        670,
+        700
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 09/12 (lancée 19:52 UTC, en retard). Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Pirates inventé. Rebondissement : LE KRAKEN ! (chatouille avec ses tentacules). Fond lavande."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
