@@ -1,0 +1,71 @@
+{
+  "slug": "magie_merge_27",
+  "episode": 27,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "MAGIE FINALE !",
+  "hook_voice": "Devine ce que devient cette petite étincelle !",
+  "twist_title": "LE POIVRIER !",
+  "twist_boom": "ATCHOUM !",
+  "twist_voice": [
+    "Oh non ! Quelqu'un a renversé le poivre !",
+    "Atchoum ! Tout le monde éternue en même temps !",
+    "À vos souhaits ! On continue la fusion !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Licorne suprême !",
+  "extra": {
+    "2": ["Le chapeau cache sûrement un lapin !"],
+    "3": ["Le grimoire connaît toutes les formules !"],
+    "4": ["Ça bouillonne dans le chaudron !"],
+    "5": ["La boule de cristal voit ton avenir !"],
+    "6": ["Un château entier, avec des tours !"]
+  },
+  "fill": [
+    "Abracadabra, encore une fusion !",
+    "Ça scintille de partout !",
+    "Regarde celui-là !",
+    "Un peu de poudre magique !",
+    "Qui a vu ma baguette ?",
+    "Formule magique, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention aux étincelles !",
+    "La magie opère !",
+    "Hop, un tour de magie !",
+    "Pas de magie sans paillettes !",
+    "Hop, fusion !",
+    "Ça brille, ça brille !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [255, 200, 222],
+    "stripe": [255, 226, 238],
+    "inner": [255, 252, 254],
+    "inner_edge": [190, 90, 200],
+    "neon": [
+      [255, 200, 30], [245, 90, 185], [60, 100, 235], [150, 70, 210],
+      [80, 200, 80], [60, 170, 235], [120, 110, 240], [255, 130, 170]
+    ]
+  },
+  "pattern": "stripes",
+  "voice": {"engine": "mb-fr1", "pitch": 58, "speed": 176},
+  "music": {
+    "bpm": 128,
+    "chords": [[52, 55, 59, 64], [48, 52, 55, 60], [55, 59, 62, 67], [50, 54, 57, 62]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["squeak:1.5"],
+    "4": ["drumroll"],
+    "5": ["vine_boom"],
+    "6": ["airhorn3"],
+    "7": ["cheer"]
+  },
+  "seed_range": [700, 730],
+  "post": {
+    "caption": "De la petite étincelle à la LICORNE SUPRÊME 🦄✨ Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #magie #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la LICORNE SUPRÊME 🦄✨",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["magie", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

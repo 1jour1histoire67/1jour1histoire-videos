@@ -524,6 +524,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 09/12 (lancée 19:52 UTC, en retard). Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Pirates inventé. Rebondissement : LE KRAKEN ! (chatouille avec ses tentacules). Fond lavande."
+    },
+    {
+      "n": 27,
+      "slug": "magie_merge_27",
+      "date": "2026-12-10",
+      "theme": "Magie",
+      "pattern": "stripes",
+      "base": [
+        255,
+        200,
+        222
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        700,
+        730
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 10/12 (lancée 18:06 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Magie inventé. Rebondissement : LE POIVRIER ! (tout le monde éternue). Fond rose pâle, bpm 128. Accroche raccourcie en « MAGIE FINALE ! » (« CRÉATURE MAGIQUE ! » débordait)."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

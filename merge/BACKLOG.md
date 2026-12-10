@@ -23,6 +23,7 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **NOËL** (ép. 24) : Boule de Noël → Bonbon → Cadeau → Pain d'épices → Lutin → Renne → Sapin → PÈRE NOËL GÉANT. Rebondissement : LE CHAT ! Bruitages : ding, squeak, airhorn, slide_whistle, cheer.
 - [x] **BONBONS** (ép. 25) : Dragée → Bonbon → Sucette → Guimauve → Barbe à papa → Bocal → Distributeur → BONBON ROYAL. Rebondissement : BROSSE À DENTS ! Bruitages : squeak, clown_honk, slide_whistle, ding, airhorn3.
 - [x] **PIRATES** (ép. 26) : Pièce d'or → Bouteille à la mer → Perroquet → Boussole → Coffre au trésor → Île → Galion → TRÉSOR GÉANT. Rebondissement : LE KRAKEN ! Bruitages : squeak, ding, vine_boom, slide_whistle, airhorn.
+- [x] **MAGIE** (ép. 27) : Étincelle → Potion → Chapeau magique → Grimoire → Chaudron → Boule de cristal → Château magique → LICORNE SUPRÊME. Rebondissement : LE POIVRIER ! (atchoum général). Bruitages : ding, squeak, drumroll, vine_boom, airhorn3, cheer.
 
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
