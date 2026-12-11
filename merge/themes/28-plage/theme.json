@@ -1,0 +1,71 @@
+{
+  "slug": "plage_merge_28",
+  "episode": 28,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "ROI DU SABLE !",
+  "hook_voice": "Devine ce que devient ce petit grain de sable !",
+  "twist_title": "LA MARÉE !",
+  "twist_boom": "SPLASH !",
+  "twist_voice": [
+    "Oh non ! Voilà la marée qui monte !",
+    "Splash ! Tout le monde est trempé !",
+    "Pas grave, on sèche et on continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Château royal !",
+  "extra": {
+    "2": ["Un pâté parfait, du premier coup !"],
+    "3": ["Le seau est prêt pour les travaux !"],
+    "4": ["La bouée part déjà nager !"],
+    "5": ["Enfin de l'ombre sous le parasol !"],
+    "6": ["Un vrai château de sable, avec des tours !"]
+  },
+  "fill": [
+    "Allez, encore une fusion !",
+    "Attention aux coups de soleil !",
+    "Regarde celui-là !",
+    "Qui a oublié la crème solaire ?",
+    "Ça sent les vacances !",
+    "Pelle, seau, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention au crabe !",
+    "Les vagues approchent !",
+    "Hop, un plongeon !",
+    "Du sable partout !",
+    "Hop, fusion !",
+    "Vive les vacances !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [160, 232, 228],
+    "stripe": [200, 245, 240],
+    "inner": [255, 252, 240],
+    "inner_edge": [235, 160, 60],
+    "neon": [
+      [240, 190, 90], [255, 140, 120], [230, 150, 60], [60, 160, 235],
+      [255, 90, 90], [255, 120, 60], [230, 170, 70], [255, 200, 30]
+    ]
+  },
+  "pattern": "rays",
+  "voice": {"engine": "mb-fr4", "pitch": 64, "speed": 172},
+  "music": {
+    "bpm": 114,
+    "chords": [[48, 52, 55, 60], [53, 57, 60, 65], [55, 59, 62, 67], [53, 57, 60, 64]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.3"],
+    "3": ["clown_honk"],
+    "4": ["slide_whistle:1"],
+    "5": ["vine_boom"],
+    "6": ["airhorn"],
+    "7": ["cheer"]
+  },
+  "seed_range": [730, 760],
+  "post": {
+    "caption": "Du petit grain de sable au CHÂTEAU ROYAL 🏰🏖️ Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #plage #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le CHÂTEAU DE SABLE ROYAL 🏰🏖️",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["plage", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

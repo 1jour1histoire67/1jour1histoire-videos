@@ -24,6 +24,7 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **BONBONS** (ép. 25) : Dragée → Bonbon → Sucette → Guimauve → Barbe à papa → Bocal → Distributeur → BONBON ROYAL. Rebondissement : BROSSE À DENTS ! Bruitages : squeak, clown_honk, slide_whistle, ding, airhorn3.
 - [x] **PIRATES** (ép. 26) : Pièce d'or → Bouteille à la mer → Perroquet → Boussole → Coffre au trésor → Île → Galion → TRÉSOR GÉANT. Rebondissement : LE KRAKEN ! Bruitages : squeak, ding, vine_boom, slide_whistle, airhorn.
 - [x] **MAGIE** (ép. 27) : Étincelle → Potion → Chapeau magique → Grimoire → Chaudron → Boule de cristal → Château magique → LICORNE SUPRÊME. Rebondissement : LE POIVRIER ! (atchoum général). Bruitages : ding, squeak, drumroll, vine_boom, airhorn3, cheer.
+- [x] **PLAGE** (ép. 28) : Grain de sable → Coquillage → Pâté de sable → Seau → Bouée → Parasol → Château de sable → CHÂTEAU ROYAL. Rebondissement : LA MARÉE ! Bruitages : squeak, clown_honk, slide_whistle, vine_boom, airhorn, cheer.
 
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
