@@ -1,0 +1,71 @@
+{
+  "slug": "camping_merge_29",
+  "episode": 29,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "ROI DU CAMPING !",
+  "hook_voice": "Devine ce que devient cette petite guimauve !",
+  "twist_title": "LES MOUSTIQUES !",
+  "twist_boom": "BZZZ !",
+  "twist_voice": [
+    "Oh non ! Voilà les moustiques !",
+    "Bzzz ! Ça pique de partout !",
+    "Vite, la moustiquaire, et on continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Camping royal !",
+  "extra": {
+    "2": ["La lampe torche éclaire toute la forêt !"],
+    "3": ["Le sac à dos est prêt pour la rando !"],
+    "4": ["La tente est montée du premier coup !"],
+    "5": ["Feu de camp ! Qui a les guimauves ?"],
+    "6": ["En route, le camping-car !"]
+  },
+  "fill": [
+    "Allez, encore une fusion !",
+    "Qui a oublié les piquets ?",
+    "Regarde celui-là !",
+    "Ça sent les grillades !",
+    "Chut, on entend un hibou !",
+    "Guimauve grillée, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Attention à la boue !",
+    "Il fait nuit noire !",
+    "Hop, sous la tente !",
+    "De l'herbe partout !",
+    "Hop, fusion !",
+    "Vive le camping !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [255, 214, 170],
+    "stripe": [255, 232, 205],
+    "inner": [255, 253, 245],
+    "inner_edge": [60, 150, 80],
+    "neon": [
+      [245, 140, 190], [235, 60, 50], [60, 140, 230], [90, 200, 90],
+      [255, 130, 50], [255, 110, 20], [80, 190, 235], [255, 200, 30]
+    ]
+  },
+  "pattern": "dots",
+  "voice": {"engine": "mb-fr1", "pitch": 60, "speed": 170},
+  "music": {
+    "bpm": 124,
+    "chords": [[50, 54, 57, 62], [55, 59, 62, 67], [47, 50, 54, 59], [52, 55, 59, 64]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["squeak:1.1"],
+    "4": ["slide_whistle:1"],
+    "5": ["howl"],
+    "6": ["clown_honk"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [760, 790],
+  "post": {
+    "caption": "De la petite guimauve au CAMPING ROYAL ⛺🔥 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #camping #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le CAMPING ROYAL ⛺🔥",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["camping", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

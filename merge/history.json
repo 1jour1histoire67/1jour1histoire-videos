@@ -1,5 +1,5 @@
 {
- "next_episode": 26,
+ "next_episode": 30,
  "episodes": [
   {
    "n": 1,
@@ -566,6 +566,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 11/12 (lancée 21:48 UTC, en retard). Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Plage inventé. Rebondissement : LA MARÉE ! (splash). Fond turquoise clair, bpm 114."
+  },
+  {
+   "n": 29,
+   "slug": "camping_merge_29",
+   "date": "2026-12-12",
+   "theme": "Camping",
+   "pattern": "dots",
+   "base": [
+    255,
+    214,
+    170
+   ],
+   "voice": "mb-fr1",
+   "seed_range": [
+    760,
+    790
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 12/12. Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Camping inventé. Rebondissement : LES MOUSTIQUES ! (bzzz). Fond pêche, motif dots, bpm 124."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
