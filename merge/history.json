@@ -587,6 +587,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 12/12. Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Camping inventé. Rebondissement : LES MOUSTIQUES ! (bzzz). Fond pêche, motif dots, bpm 124."
+  },
+  {
+   "n": 30,
+   "slug": "salledebain_merge_30",
+   "date": "2026-12-14",
+   "theme": "Salle de bain",
+   "pattern": "checker",
+   "base": [
+    180,
+    222,
+    255
+   ],
+   "voice": "mb-fr4",
+   "seed_range": [
+    790,
+    820
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 14/12 (lancée 18:07 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Salle de bain inventé. Rebondissement : UNE ARAIGNÉE ! (AAAH). Fond bleu ciel, motif checker, bpm 132."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
