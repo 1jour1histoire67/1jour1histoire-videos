@@ -1,0 +1,71 @@
+{
+  "slug": "potager_merge_31",
+  "episode": 31,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "ROI DU POTAGER !",
+  "hook_voice": "Devine ce que devient ce tout petit petit pois !",
+  "twist_title": "UN LAPIN !",
+  "twist_boom": "CROC !",
+  "twist_voice": [
+    "Oh non ! Un lapin dans le potager !",
+    "Il croque tout ! Cachez les carottes !",
+    "Ouf, il a mangé une salade, il est reparti !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Potiron royal !",
+  "extra": {
+    "2": ["Une carotte ! Bon pour les yeux !"],
+    "3": ["La tomate est toute rouge de fierté !"],
+    "4": ["L'aubergine fait sa star !"],
+    "5": ["Un chou ! Mon petit chou !"],
+    "6": ["Le potiron est énorme !"]
+  },
+  "fill": [
+    "Allez, on arrose et on fusionne !",
+    "Ça pousse, ça pousse !",
+    "Regarde celui-là !",
+    "Mange tes légumes !",
+    "Récolte record !",
+    "Plouf, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Le jardinier est fier !",
+    "Encore un peu d'engrais !",
+    "Hop, dans le panier !",
+    "Ça sent la soupe !",
+    "Hop, fusion !",
+    "Vive le potager !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [212, 242, 170],
+    "stripe": [236, 252, 205],
+    "inner": [255, 254, 246],
+    "inner_edge": [120, 170, 40],
+    "neon": [
+      [110, 200, 60], [240, 70, 110], [255, 140, 30], [235, 50, 50],
+      [150, 80, 200], [80, 190, 90], [255, 150, 40], [255, 195, 30]
+    ]
+  },
+  "pattern": "spiral",
+  "voice": {"engine": "mb-fr1", "pitch": 60, "speed": 170},
+  "music": {
+    "bpm": 118,
+    "chords": [[55, 59, 62, 67], [52, 55, 59, 64], [48, 52, 55, 60], [50, 54, 57, 62]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["squeak:1.1"],
+    "4": ["record_scratch"],
+    "5": ["slide_whistle:0"],
+    "6": ["vine_boom"],
+    "7": ["cheer"]
+  },
+  "seed_range": [820, 850],
+  "post": {
+    "caption": "Du petit pois au POTIRON ROYAL 🎃🥕 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #potager #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le POTIRON ROYAL 🎃🥕",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["potager", "légumes", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
