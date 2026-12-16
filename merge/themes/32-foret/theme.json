@@ -1,0 +1,71 @@
+{
+  "slug": "foret_merge_32",
+  "episode": 32,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "ROI DE LA FORÊT !",
+  "hook_voice": "Devine ce que devient ce tout petit gland !",
+  "twist_title": "UN PUTOIS !",
+  "twist_boom": "PSCHITT !",
+  "twist_voice": [
+    "Oh non ! Un putois dans la forêt !",
+    "Pouah, ça sent trop mauvais ! Bouchez-vous le nez !",
+    "Ouf, le vent a tout soufflé, il est parti !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Chêne royal !",
+  "extra": {
+    "2": ["Un hérisson ! Attention, ça pique !"],
+    "3": ["L'écureuil cache ses noisettes !"],
+    "4": ["Le renard est trop rusé !"],
+    "5": ["Le hibou ouvre grand les yeux !"],
+    "6": ["Un ours ! Il veut un câlin !"]
+  },
+  "fill": [
+    "Allez, on se balade et on fusionne !",
+    "Ça grandit dans les bois !",
+    "Regarde celui-là !",
+    "Chut, on entend les oiseaux !",
+    "Quelle belle forêt !",
+    "Crac, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Les feuilles tombent partout !",
+    "Encore une petite balade !",
+    "Hop, sous les arbres !",
+    "Ça sent la mousse !",
+    "Hop, fusion !",
+    "Vive la forêt !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [255, 236, 150],
+    "stripe": [255, 246, 196],
+    "inner": [255, 253, 240],
+    "inner_edge": [190, 130, 30],
+    "neon": [
+      [215, 140, 60], [235, 55, 55], [120, 85, 60], [240, 125, 45],
+      [255, 115, 30], [165, 120, 85], [150, 95, 55], [80, 185, 70]
+    ]
+  },
+  "pattern": "rays",
+  "voice": {"engine": "mb-fr4", "pitch": 66, "speed": 176},
+  "music": {
+    "bpm": 128,
+    "chords": [[57, 60, 64, 69], [53, 57, 60, 65], [48, 52, 55, 60], [55, 59, 62, 67]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.3"],
+    "3": ["pew"],
+    "4": ["clown_honk"],
+    "5": ["howl"],
+    "6": ["dun_dun_dun"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [850, 880],
+  "post": {
+    "caption": "Du petit gland au CHÊNE ROYAL 🌳🦊 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #foret #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le CHÊNE ROYAL 🌳🦊",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["forêt", "animaux", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

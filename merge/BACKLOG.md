@@ -29,5 +29,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **SALLE DE BAIN** (ép. 30) : Goutte → Bulle → Savon → Canard en plastique → Éponge → Shampoing → Baignoire → BAIGNOIRE ROYALE. Rebondissement : UNE ARAIGNÉE ! Bruitages : squeak, clown_honk, pew, slide_whistle, vine_boom, airhorn3.
 - [x] **POTAGER** (ép. 31) : Petit pois → Radis → Carotte → Tomate → Aubergine → Chou → Potiron → POTIRON ROYAL. Rebondissement : UN LAPIN ! Bruitages : ding, squeak, record_scratch, slide_whistle, vine_boom, cheer.
 
+- [x] **FORÊT** (ép. 32) : Gland → Champignon → Hérisson → Écureuil → Renard → Hibou → Ours → CHÊNE ROYAL. Rebondissement : UN PUTOIS ! Bruitages : squeak, pew, clown_honk, howl, dun_dun_dun, airhorn3.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
