@@ -1,0 +1,71 @@
+{
+  "slug": "jouets_merge_33",
+  "episode": 33,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "JOUET SUPRÊME !",
+  "hook_voice": "Devine ce que devient cette toute petite bille !",
+  "twist_title": "L'HEURE DU DODO !",
+  "twist_boom": "DRIIING !",
+  "twist_voice": [
+    "Oh non ! Le réveil sonne l'heure du dodo !",
+    "Tout le monde au lit, on range les jouets !",
+    "Ouf, encore cinq minutes de jeu !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Coffre royal !",
+  "extra": {
+    "2": ["La toupie tourne, tourne, tourne !"],
+    "3": ["Un cube ! On construit une tour !"],
+    "4": ["Vroum vroum, la petite voiture !"],
+    "5": ["Hue dada, le cheval à bascule !"],
+    "6": ["Un château fort ! À l'attaque des coussins !"]
+  },
+  "fill": [
+    "Allez, on joue et on fusionne !",
+    "Ça grandit dans la chambre !",
+    "Regarde celui-là !",
+    "Qui a laissé traîner ça ?",
+    "Quelle belle collection !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça devient énorme là.",
+    "Les jouets débordent partout !",
+    "Encore une petite partie !",
+    "Hop, dans le coffre !",
+    "C'est la récré !",
+    "Hop, fusion !",
+    "Vive les jouets !"
+  ],
+  "say_replace": {},
+  "colors": {
+    "base": [222, 206, 255],
+    "stripe": [236, 226, 255],
+    "inner": [251, 248, 255],
+    "inner_edge": [120, 80, 200],
+    "neon": [
+      [60, 140, 240], [240, 70, 90], [255, 170, 30], [80, 200, 120],
+      [235, 50, 50], [200, 130, 70], [150, 150, 175], [255, 200, 40]
+    ]
+  },
+  "pattern": "stripes",
+  "voice": {"engine": "mb-fr1", "pitch": 59, "speed": 170},
+  "music": {
+    "bpm": 112,
+    "chords": [[50, 54, 57, 62], [55, 59, 62, 67], [52, 55, 59, 64], [57, 61, 64, 69]]
+  },
+  "sfx_reveal": {
+    "2": ["slide_whistle:1"],
+    "3": ["ding"],
+    "4": ["airhorn"],
+    "5": ["clown_honk"],
+    "6": ["drumroll"],
+    "7": ["cheer"]
+  },
+  "seed_range": [880, 910],
+  "post": {
+    "caption": "De la petite bille au COFFRE ROYAL 🧸🎲 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #jouets #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le COFFRE À JOUETS ROYAL 🧸🎲",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["jouets", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
