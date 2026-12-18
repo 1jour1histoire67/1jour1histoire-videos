@@ -31,5 +31,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 
 - [x] **FORÊT** (ép. 32) : Gland → Champignon → Hérisson → Écureuil → Renard → Hibou → Ours → CHÊNE ROYAL. Rebondissement : UN PUTOIS ! Bruitages : squeak, pew, clown_honk, howl, dun_dun_dun, airhorn3.
 - [x] **JOUETS** (ép. 33) : Bille → Dé → Toupie → Cube → Petite voiture → Cheval à bascule → Château fort → COFFRE ROYAL. Rebondissement : L'HEURE DU DODO ! (réveil). Bruitages : slide_whistle, ding, airhorn, clown_honk, drumroll, cheer.
+- [x] **GLACES** (ép. 34) : Pépite → Boule de glace → Cornet → Bâtonnet glacé → Milk-shake → Coupe glacée → Camion de glaces → GLACE ROYALE. Rebondissement : LA CANICULE ! (soleil à lunettes). Bruitages : squeak, pew, slide_whistle, ding, airhorn3, cheer.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)

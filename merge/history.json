@@ -1,5 +1,5 @@
 {
-  "next_episode": 30,
+  "next_episode": 35,
   "episodes": [
     {
       "n": 1,
@@ -671,6 +671,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 17/12 (lancée 17:21 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Jouets inventé. Rebondissement : L'HEURE DU DODO ! (réveil, DRIIING). Fond lavande, motif stripes, bpm 112."
+    },
+    {
+      "n": 34,
+      "slug": "glaces_merge_34",
+      "date": "2026-12-18",
+      "theme": "Glaces",
+      "pattern": "dots",
+      "base": [
+        255,
+        212,
+        226
+      ],
+      "voice": "mb-fr4",
+      "seed_range": [
+        910,
+        940
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 18/12 (lancée 16:44 UTC, en retard). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Glaces inventé. Rebondissement : LA CANICULE ! (ÇA FOND). Fond rose bonbon, motif dots, bpm 124."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
