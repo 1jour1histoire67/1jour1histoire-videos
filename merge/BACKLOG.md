@@ -33,5 +33,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **JOUETS** (ép. 33) : Bille → Dé → Toupie → Cube → Petite voiture → Cheval à bascule → Château fort → COFFRE ROYAL. Rebondissement : L'HEURE DU DODO ! (réveil). Bruitages : slide_whistle, ding, airhorn, clown_honk, drumroll, cheer.
 - [x] **GLACES** (ép. 34) : Pépite → Boule de glace → Cornet → Bâtonnet glacé → Milk-shake → Coupe glacée → Camion de glaces → GLACE ROYALE. Rebondissement : LA CANICULE ! (soleil à lunettes). Bruitages : squeak, pew, slide_whistle, ding, airhorn3, cheer.
 - [x] **PETIT-DÉJ** (ép. 35) : Céréale → Myrtille → Tartine → Œuf au plat → Croissant → Bol de céréales → Théière → PANCAKE ROYAL. Rebondissement : UNE MOUCHE ! Bruitages : ding, squeak, record_scratch, clown_honk, slide_whistle, airhorn.
+- [x] **BIJOUX** (ép. 36) : Caillou → Pépite d'or → Perle → Rubis → Émeraude → Saphir → Améthyste → DIAMANT ROYAL. Rebondissement : UNE PIE ! (voleuse). Bruitages : ding, pew, squeak, drumroll, vine_boom, airhorn3.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)

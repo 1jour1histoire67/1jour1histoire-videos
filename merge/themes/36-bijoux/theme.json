@@ -1,0 +1,71 @@
+{
+  "slug": "bijoux_merge_36",
+  "episode": 36,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "DIAMANT GÉANT !",
+  "hook_voice": "Devine ce que devient ce tout petit caillou !",
+  "twist_title": "UNE PIE !",
+  "twist_boom": "CHAC CHAC !",
+  "twist_voice": [
+    "Oh non ! Une pie voleuse fonce sur les bijoux !",
+    "Lâche ça, la pie, ce n'est pas à toi !",
+    "Ouf, elle est repartie avec une petite cuillère ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Diamant royal !",
+  "extra": {
+    "2": ["Une perle toute brillante !"],
+    "3": ["Un rubis rouge comme une cerise !"],
+    "4": ["Une émeraude, verte et précieuse !"],
+    "5": ["Un saphir bleu comme l'océan !"],
+    "6": ["Une améthyste violette, magnifique !"]
+  },
+  "fill": [
+    "Allez, on fusionne les trésors !",
+    "Ça brille de plus en plus !",
+    "Regarde celui-là !",
+    "Encore un caillou !",
+    "On devient riche !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça scintille de partout là.",
+    "Attention, ça éblouit !",
+    "Encore une pépite !",
+    "Hop, dans le coffre !",
+    "Quel trésor !",
+    "Hop, fusion !",
+    "Vive les bijoux !"
+  ],
+  "say_replace": {"CHAC CHAC": "tchak tchak", "Chac": "Tchak"},
+  "colors": {
+    "base": [200, 248, 222],
+    "stripe": [228, 255, 240],
+    "inner": [252, 255, 253],
+    "inner_edge": [50, 170, 120],
+    "neon": [
+      [130, 130, 150], [225, 165, 20], [160, 150, 200], [225, 35, 70],
+      [30, 170, 90], [40, 100, 230], [150, 70, 220], [60, 190, 230]
+    ]
+  },
+  "pattern": "spiral",
+  "voice": {"engine": "mb-fr4", "pitch": 64, "speed": 176},
+  "music": {
+    "bpm": 120,
+    "chords": [[57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67], [52, 56, 59, 64]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["pew"],
+    "4": ["squeak:1.2"],
+    "5": ["drumroll"],
+    "6": ["vine_boom"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [970, 1000],
+  "post": {
+    "caption": "Du petit caillou au DIAMANT ROYAL 💎👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #bijoux #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le DIAMANT ROYAL 💎👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["pierres précieuses", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
