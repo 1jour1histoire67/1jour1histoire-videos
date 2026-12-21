@@ -1,5 +1,5 @@
 {
- "next_episode": 35,
+ "next_episode": 38,
  "episodes": [
   {
    "n": 1,
@@ -734,6 +734,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 20/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Bijoux inventé. Rebondissement : UNE PIE ! (voleuse, CHAC CHAC). Fond vert menthe, motif spiral, bpm 120. Graine retenue 991."
+  },
+  {
+   "n": 37,
+   "slug": "savane_merge_37",
+   "date": "2026-12-21",
+   "theme": "Savane",
+   "pattern": "rays",
+   "base": [
+    255,
+    226,
+    160
+   ],
+   "voice": "mb-fr1",
+   "seed_range": [
+    1000,
+    1030
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 21/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (aucun navigateur connecté) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Savane inventé. Rebondissement : TEMPÊTE DE SABLE ! (FFFIOUUU). Fond jaune sable, motif rays, bpm 128."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

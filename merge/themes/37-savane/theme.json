@@ -1,0 +1,71 @@
+{
+  "slug": "savane_merge_37",
+  "episode": 37,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "ROI DE LA SAVANE !",
+  "hook_voice": "Devine ce que devient ce tout petit suricate !",
+  "twist_title": "TEMPÊTE DE SABLE !",
+  "twist_boom": "FFFIOUUU !",
+  "twist_voice": [
+    "Oh non ! Une tempête de sable arrive sur la savane !",
+    "Fermez les yeux, ça gratte de partout !",
+    "Ouf, elle est repartie dans le désert ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ L'",
+  "final_voice": "Éléphant royal !",
+  "extra": {
+    "2": ["Un zèbre ! Rayé de la tête aux pieds !"],
+    "3": ["Le guépard, le plus rapide de tous !"],
+    "4": ["Le lion rugit trop fort !"],
+    "5": ["La girafe voit tout de là-haut !"],
+    "6": ["Un hippopotame tout violet !"]
+  },
+  "fill": [
+    "Allez, on fusionne les animaux !",
+    "La savane se réveille !",
+    "Regarde celui-là !",
+    "Encore un suricate !",
+    "Ça devient énorme !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça court de partout là.",
+    "Attention, ça déboule !",
+    "Encore un phacochère !",
+    "Hop, au point d'eau !",
+    "Quelle équipe !",
+    "Hop, fusion !",
+    "Vive la savane !"
+  ],
+  "say_replace": {"FFFIOUUU": "fiou", "Phacochère": "Phakochère", "phacochère": "phakochère"},
+  "colors": {
+    "base": [255, 226, 160],
+    "stripe": [255, 240, 196],
+    "inner": [255, 253, 245],
+    "inner_edge": [215, 140, 40],
+    "neon": [
+      [215, 160, 90], [190, 110, 90], [60, 60, 70], [235, 175, 30],
+      [215, 110, 20], [220, 160, 40], [140, 110, 200], [110, 140, 190]
+    ]
+  },
+  "pattern": "rays",
+  "voice": {"engine": "mb-fr1", "pitch": 58, "speed": 170},
+  "music": {
+    "bpm": 128,
+    "chords": [[60, 64, 67, 72], [57, 60, 64, 69], [62, 65, 69, 74], [55, 59, 62, 67]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.0"],
+    "3": ["pew"],
+    "4": ["howl"],
+    "5": ["slide_whistle:1"],
+    "6": ["vine_boom"],
+    "7": ["airhorn"]
+  },
+  "seed_range": [1000, 1030],
+  "post": {
+    "caption": "Du petit suricate à l'ÉLÉPHANT ROYAL 🐘👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #savane #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé l'ÉLÉPHANT ROYAL 🐘👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["animaux de la savane", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
