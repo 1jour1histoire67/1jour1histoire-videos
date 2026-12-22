@@ -755,6 +755,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 21/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (aucun navigateur connecté) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Savane inventé. Rebondissement : TEMPÊTE DE SABLE ! (FFFIOUUU). Fond jaune sable, motif rays, bpm 128."
+  },
+  {
+   "n": 38,
+   "slug": "fromages_merge_38",
+   "date": "2026-12-22",
+   "theme": "Fromages",
+   "pattern": "stripes",
+   "base": [
+    228,
+    214,
+    255
+   ],
+   "voice": "mb-fr4",
+   "seed_range": [
+    1030,
+    1060
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 22/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Fromages inventé. Rebondissement : UNE SOURIS ! (SCRONCH). Fond lavande, motif stripes, bpm 112."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

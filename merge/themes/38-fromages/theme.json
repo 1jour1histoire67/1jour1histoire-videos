@@ -1,0 +1,71 @@
+{
+  "slug": "fromages_merge_38",
+  "episode": 38,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "FONDUE ROYALE !",
+  "hook_voice": "Devine ce que devient cette toute petite miette de fromage !",
+  "twist_title": "UNE SOURIS !",
+  "twist_boom": "SCRONCH !",
+  "twist_voice": [
+    "Oh non ! Une souris a senti l'odeur du fromage !",
+    "Elle grignote tout, cachez le camembert !",
+    "Ouf, elle est rentrée dans son trou, le ventre plein ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Fondue royale !",
+  "extra": {
+    "2": ["Une mozzarella toute blanche et toute ronde !"],
+    "3": ["Une bûche de chèvre, ça sent fort !"],
+    "4": ["Le camembert coule déjà !"],
+    "5": ["L'emmental, avec plein de trous !"],
+    "6": ["Une meule géante, elle roule toute seule !"]
+  },
+  "fill": [
+    "Allez, on fusionne les fromages !",
+    "Ça sent de plus en plus fort !",
+    "Regarde celui-là !",
+    "Encore une miette !",
+    "Ça devient énorme !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça fond de partout là.",
+    "Attention, ça coule !",
+    "Encore un petit dé !",
+    "Hop, sur le plateau !",
+    "Quel plateau de fromages !",
+    "Hop, fusion !",
+    "Vive le fromage !"
+  ],
+  "say_replace": {"SCRONCH": "scronch", "mozzarella": "mozarella", "Mozzarella": "Mozarella", "emmental": "émental", "Emmental": "Émental"},
+  "colors": {
+    "base": [228, 214, 255],
+    "stripe": [241, 233, 255],
+    "inner": [253, 251, 255],
+    "inner_edge": [140, 95, 215],
+    "neon": [
+      [240, 190, 40], [235, 170, 30], [170, 170, 190], [150, 150, 170],
+      [205, 140, 60], [240, 180, 20], [215, 120, 30], [220, 60, 70]
+    ]
+  },
+  "pattern": "stripes",
+  "voice": {"engine": "mb-fr4", "pitch": 67, "speed": 168},
+  "music": {
+    "bpm": 112,
+    "chords": [[62, 65, 69, 74], [58, 62, 65, 70], [60, 64, 67, 72], [57, 61, 64, 69]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["fart"],
+    "4": ["slide_whistle:0"],
+    "5": ["squeak:1.3"],
+    "6": ["drumroll"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [1030, 1060],
+  "post": {
+    "caption": "De la petite miette à la FONDUE ROYALE 🧀👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #fromage #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la FONDUE ROYALE 🧀👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["fromage", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

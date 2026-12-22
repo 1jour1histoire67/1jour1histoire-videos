@@ -35,5 +35,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **PETIT-DÉJ** (ép. 35) : Céréale → Myrtille → Tartine → Œuf au plat → Croissant → Bol de céréales → Théière → PANCAKE ROYAL. Rebondissement : UNE MOUCHE ! Bruitages : ding, squeak, record_scratch, clown_honk, slide_whistle, airhorn.
 - [x] **BIJOUX** (ép. 36) : Caillou → Pépite d'or → Perle → Rubis → Émeraude → Saphir → Améthyste → DIAMANT ROYAL. Rebondissement : UNE PIE ! (voleuse). Bruitages : ding, pew, squeak, drumroll, vine_boom, airhorn3.
 - [x] **SAVANE** (ép. 37) : Suricate → Phacochère → Zèbre → Guépard → Lion → Girafe → Hippopotame → ÉLÉPHANT ROYAL. Rebondissement : TEMPÊTE DE SABLE ! (tourbillon grognon). Bruitages : squeak, pew, howl, slide_whistle, vine_boom, airhorn.
+- [x] **FROMAGES** (ép. 38) : Miette → Dé de fromage → Mozzarella → Chèvre → Camembert → Emmental → Meule → FONDUE ROYALE. Rebondissement : UNE SOURIS ! (gourmande). Bruitages : ding, fart, slide_whistle, squeak, drumroll, airhorn3.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
