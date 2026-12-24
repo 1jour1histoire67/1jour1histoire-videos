@@ -776,6 +776,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 22/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Fromages inventé. Rebondissement : UNE SOURIS ! (SCRONCH). Fond lavande, motif stripes, bpm 112."
+  },
+  {
+   "n": 39,
+   "slug": "oiseaux_merge_39",
+   "date": "2026-12-24",
+   "theme": "Oiseaux",
+   "pattern": "dots",
+   "base": [
+    255,
+    214,
+    226
+   ],
+   "voice": "mb-fr1",
+   "seed_range": [
+    1060,
+    1090
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 23/12 lancée le 24/12 10:10 UTC. Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Oiseaux inventé. Rebondissement : UN ÉPOUVANTAIL ! (BOUH). Fond rose, motif dots, bpm 96."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

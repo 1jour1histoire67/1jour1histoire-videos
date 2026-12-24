@@ -1,0 +1,71 @@
+{
+  "slug": "oiseaux_merge_39",
+  "episode": 39,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "PHÉNIX ROYAL !",
+  "hook_voice": "Devine ce que devient cette toute petite plume !",
+  "twist_title": "UN ÉPOUVANTAIL !",
+  "twist_boom": "BOUH !",
+  "twist_voice": [
+    "Oh non ! Un épouvantail débarque dans le nid !",
+    "Tout le monde s'envole, c'est la panique dans les plumes !",
+    "Ouf, il n'avait qu'un chapeau de paille et pas de cerveau ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Phénix royal !",
+  "extra": {
+    "2": ["Un poussin tout jaune, piou piou !"],
+    "3": ["Un moineau qui pique les miettes !"],
+    "4": ["Le pigeon roucoule déjà !"],
+    "5": ["Un perroquet qui répète tout !"],
+    "6": ["Un flamant rose sur une seule patte !"]
+  },
+  "fill": [
+    "Allez, on fusionne les oiseaux !",
+    "Ça gazouille de partout !",
+    "Regarde celui-là !",
+    "Encore une plume !",
+    "Ça devient énorme !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça vole haut là.",
+    "Attention aux plumes !",
+    "Encore un petit œuf !",
+    "Hop, dans le nid !",
+    "Quelle volière !",
+    "Hop, fusion !",
+    "Cui cui cui !"
+  ],
+  "say_replace": {"BOUH": "bou", "piou piou": "pioupiou", "Cui cui cui": "Kui kui kui"},
+  "colors": {
+    "base": [255, 214, 226],
+    "stripe": [255, 230, 238],
+    "inner": [255, 251, 253],
+    "inner_edge": [225, 90, 135],
+    "neon": [
+      [240, 120, 160], [250, 200, 60], [250, 205, 40], [180, 130, 80],
+      [140, 150, 175], [40, 190, 90], [250, 120, 160], [245, 90, 30]
+    ]
+  },
+  "pattern": "dots",
+  "voice": {"engine": "mb-fr1", "pitch": 62, "speed": 176},
+  "music": {
+    "bpm": 96,
+    "chords": [[64, 67, 71, 76], [60, 64, 67, 72], [62, 65, 69, 74], [59, 62, 67, 71]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.6"],
+    "3": ["pew"],
+    "4": ["clown_honk"],
+    "5": ["slide_whistle:1"],
+    "6": ["ding"],
+    "7": ["airhorn"]
+  },
+  "seed_range": [1060, 1090],
+  "post": {
+    "caption": "De la petite plume au PHÉNIX ROYAL 🪶👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #oiseaux #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le PHÉNIX ROYAL 🪶👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["oiseaux", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
