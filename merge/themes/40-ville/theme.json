@@ -1,0 +1,71 @@
+{
+  "slug": "ville_merge_40",
+  "episode": 40,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "MÉGA-CITÉ !",
+  "hook_voice": "Devine ce que devient cette toute petite brique !",
+  "twist_title": "LES TRAVAUX !",
+  "twist_boom": "BRRRRR !",
+  "twist_voice": [
+    "Oh non ! Les travaux arrivent avec un marteau-piqueur !",
+    "Ça tremble de partout, toute la ville fait des bonds !",
+    "Ouf, c'était juste pour réparer un trottoir ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Méga-cité !",
+  "extra": {
+    "2": ["Une petite cabane en bois !"],
+    "3": ["Une maison avec une cheminée !"],
+    "4": ["Un immeuble plein de fenêtres !"],
+    "5": ["Une tour qui touche les nuages !"],
+    "6": ["Un gratte-ciel tout en vitres !"]
+  },
+  "fill": [
+    "Allez, on construit la ville !",
+    "Ça bâtit de partout !",
+    "Regarde celle-là !",
+    "Encore une brique !",
+    "Ça devient immense !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça monte haut là.",
+    "Attention au chantier !",
+    "Encore une petite niche !",
+    "Hop, un étage de plus !",
+    "Quelle grande ville !",
+    "Hop, fusion !",
+    "Tout le monde au chantier !"
+  ],
+  "say_replace": {"BRRRRR": "brrr", "Méga-cité": "Méga cité", "Gratte-ciel": "Gratte ciel", "gratte-ciel": "gratte ciel"},
+  "colors": {
+    "base": [196, 232, 255],
+    "stripe": [222, 242, 255],
+    "inner": [252, 254, 255],
+    "inner_edge": [60, 130, 210],
+    "neon": [
+      [225, 95, 60], [205, 145, 80], [90, 200, 80], [55, 130, 230],
+      [110, 215, 170], [165, 125, 240], [120, 200, 245], [255, 205, 55]
+    ]
+  },
+  "pattern": "checker",
+  "voice": {"engine": "mb-fr4", "pitch": 66, "speed": 172},
+  "music": {
+    "bpm": 132,
+    "chords": [[62, 66, 69, 74], [67, 71, 74, 79], [64, 67, 71, 76], [69, 73, 76, 81]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["squeak:1.3"],
+    "4": ["record_scratch"],
+    "5": ["slide_whistle:1"],
+    "6": ["vine_boom"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [1090, 1120],
+  "post": {
+    "caption": "De la petite brique à la MÉGA-CITÉ 🧱🏙️ Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #ville #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la MÉGA-CITÉ 🧱🏙️",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["ville", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
