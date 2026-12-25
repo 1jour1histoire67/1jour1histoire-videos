@@ -38,5 +38,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **FROMAGES** (ép. 38) : Miette → Dé de fromage → Mozzarella → Chèvre → Camembert → Emmental → Meule → FONDUE ROYALE. Rebondissement : UNE SOURIS ! (gourmande). Bruitages : ding, fart, slide_whistle, squeak, drumroll, airhorn3.
 - [x] **OISEAUX** (ép. 39) : Plume → Œuf → Poussin → Moineau → Pigeon → Perroquet → Flamant rose → PHÉNIX ROYAL. Rebondissement : UN ÉPOUVANTAIL ! Bruitages : squeak, pew, clown_honk, slide_whistle, ding, airhorn.
 - [x] **VILLE** (ép. 40) : Brique → Niche → Cabane → Maison → Immeuble → Tour → Gratte-ciel → MÉGA-CITÉ. Rebondissement : LES TRAVAUX ! (marteau-piqueur). Bruitages : ding, squeak, record_scratch, slide_whistle, vine_boom, airhorn3.
+- [x] **CUISINE** (ép. 41) : Sucre → Cuillère → Tasse → Bol → Mixeur → Poêle → Four → MARMITE ROYALE. Rebondissement : UN GRILLE-PAIN ! Bruitages : squeak, ding, pew, clown_honk, dun_dun_dun, cheer.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)

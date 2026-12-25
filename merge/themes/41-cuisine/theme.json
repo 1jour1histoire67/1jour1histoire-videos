@@ -1,0 +1,71 @@
+{
+  "slug": "cuisine_merge_41",
+  "episode": 41,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "MARMITE ROYALE !",
+  "hook_voice": "Devine ce que devient ce tout petit morceau de sucre !",
+  "twist_title": "UN GRILLE-PAIN !",
+  "twist_boom": "TCHAC !",
+  "twist_voice": [
+    "Oh non ! Un grille-pain grognon débarque dans la cuisine !",
+    "Il éjecte des tartines partout, ça vole dans tous les sens !",
+    "Ouf, il voulait juste préparer le goûter ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Marmite royale !",
+  "extra": {
+    "2": ["Une tasse de chocolat chaud !"],
+    "3": ["Un bol de soupe tout fumant !"],
+    "4": ["Un mixeur qui fait des smoothies !"],
+    "5": ["Une poêle avec un œuf au plat !"],
+    "6": ["Un four tout chaud !"]
+  },
+  "fill": [
+    "Allez, on passe en cuisine !",
+    "Ça mijote de partout !",
+    "Regarde celle-là !",
+    "Encore un sucre !",
+    "Ça sent super bon !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Ça chauffe là.",
+    "Attention, ça déborde !",
+    "Encore une petite cuillère !",
+    "Hop, une pincée de plus !",
+    "Quelle grande recette !",
+    "Hop, fusion !",
+    "À table tout le monde !"
+  ],
+  "say_replace": {"TCHAC": "tchac", "smoothies": "smouzi"},
+  "colors": {
+    "base": [200, 244, 214],
+    "stripe": [224, 251, 233],
+    "inner": [252, 255, 253],
+    "inner_edge": [40, 160, 100],
+    "neon": [
+      [190, 195, 215], [150, 160, 185], [245, 120, 170], [60, 195, 190],
+      [150, 110, 235], [90, 90, 110], [250, 145, 55], [235, 60, 50]
+    ]
+  },
+  "pattern": "spiral",
+  "voice": {"engine": "mb-fr1", "pitch": 61, "speed": 177},
+  "music": {
+    "bpm": 104,
+    "chords": [[60, 64, 67, 72], [65, 69, 72, 77], [67, 71, 74, 79], [57, 60, 64, 69]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.5"],
+    "3": ["ding"],
+    "4": ["pew"],
+    "5": ["clown_honk"],
+    "6": ["dun_dun_dun"],
+    "7": ["cheer"]
+  },
+  "seed_range": [1120, 1150],
+  "post": {
+    "caption": "Du petit sucre à la MARMITE ROYALE 🍬🍲 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #cuisine #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la MARMITE ROYALE 🍬🍲",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["cuisine", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

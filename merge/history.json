@@ -818,6 +818,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 24/12 (lancée 16:30 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Ville inventé. Rebondissement : LES TRAVAUX ! (marteau-piqueur, BRRRRR). Fond bleu ciel, motif checker, bpm 132. 1er rendu refait : « UN MARTEAU-PIQUEUR ! » débordait de l'écran."
+    },
+    {
+      "n": 41,
+      "slug": "cuisine_merge_41",
+      "date": "2026-12-25",
+      "theme": "Cuisine",
+      "pattern": "spiral",
+      "base": [
+        200,
+        244,
+        214
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        1120,
+        1150
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 25/12 (lancée 13:35 UTC). Aucun navigateur connecté : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Cuisine inventé. Rebondissement : UN GRILLE-PAIN ! (TCHAC). Fond vert menthe, motif spiral, bpm 104."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
