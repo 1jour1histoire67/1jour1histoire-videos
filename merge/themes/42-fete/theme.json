@@ -1,0 +1,71 @@
+{
+  "slug": "fete_merge_42",
+  "episode": 42,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "FEU D'ARTIFICE !",
+  "hook_voice": "Devine ce que devient ce tout petit confetti !",
+  "twist_title": "UNE ÉPINGLE !",
+  "twist_boom": "POP !",
+  "twist_voice": [
+    "Oh non ! Une épingle piquante débarque à la fête !",
+    "Elle fait éclater tous les ballons, pop, pop, pop !",
+    "Ouf, elle voulait juste accrocher une guirlande ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Feu d'artifice royal !",
+  "extra": {
+    "2": ["Un ballon tout rouge !"],
+    "3": ["Un chapeau pointu pour la fête !"],
+    "4": ["Un lampion qui brille !"],
+    "5": ["Une piñata pleine de bonbons !"],
+    "6": ["Une montgolfière qui s'envole !"]
+  },
+  "fill": [
+    "Allez, que la fête commence !",
+    "Ça danse de partout !",
+    "Regarde celui-là !",
+    "Encore un confetti !",
+    "Monte le son !",
+    "Pouf, fusion !",
+    "On y est presque !",
+    "Quelle ambiance !",
+    "Attention, ça déborde !",
+    "Encore un petit serpentin !",
+    "Hop, un de plus !",
+    "C'est la plus grande fête !",
+    "Hop, fusion !",
+    "Tout le monde sur la piste !"
+  ],
+  "say_replace": {"POP": "pope", "pop": "pope", "piñata": "pignata", "Piñata": "Pignata"},
+  "colors": {
+    "base": [255, 236, 170],
+    "stripe": [255, 246, 205],
+    "inner": [255, 254, 246],
+    "inner_edge": [230, 135, 30],
+    "neon": [
+      [245, 120, 170], [40, 200, 195], [235, 60, 50], [150, 110, 235],
+      [250, 145, 55], [110, 210, 80], [70, 140, 240], [250, 110, 160]
+    ]
+  },
+  "pattern": "rays",
+  "voice": {"engine": "mb-fr4", "pitch": 66, "speed": 172},
+  "music": {
+    "bpm": 122,
+    "chords": [[65, 69, 72, 77], [62, 65, 69, 74], [58, 62, 65, 70], [60, 64, 67, 72]]
+  },
+  "sfx_reveal": {
+    "2": ["slide_whistle:1"],
+    "3": ["clown_honk"],
+    "4": ["ding"],
+    "5": ["drumroll"],
+    "6": ["vine_boom"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [1150, 1180],
+  "post": {
+    "caption": "Du petit confetti au FEU D'ARTIFICE ROYAL 🎉🎆 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #fete #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le FEU D'ARTIFICE ROYAL 🎉🎆",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["fête", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
