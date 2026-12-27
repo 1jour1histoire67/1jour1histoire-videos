@@ -1,0 +1,71 @@
+{
+  "slug": "marais_merge_43",
+  "episode": 43,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "DRAGON ROYAL !",
+  "hook_voice": "Devine ce que devient ce tout petit têtard !",
+  "twist_title": "UN HÉRON !",
+  "twist_boom": "CLAC !",
+  "twist_voice": [
+    "Oh non ! Un héron affamé débarque dans le marais !",
+    "Il claque du bec sur tout le monde, clac, clac, clac !",
+    "Ouf, il cherchait juste ses lunettes ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Dragon royal des marais !",
+  "extra": {
+    "2": ["Une tortue toute lente !"],
+    "3": ["Un lézard qui bronze !"],
+    "4": ["Un serpent qui fait des nœuds !"],
+    "5": ["Un iguane plein de piquants !"],
+    "6": ["Un crocodile qui sourit !"]
+  },
+  "fill": [
+    "Allez, plouf dans le marais !",
+    "Ça saute de partout !",
+    "Regarde celui-là !",
+    "Encore un têtard !",
+    "Ça glisse, ça glisse !",
+    "Splatch, fusion !",
+    "On y est presque !",
+    "Quelle grenouille !",
+    "Attention, ça déborde !",
+    "Encore une petite grenouille !",
+    "Hop, un de plus !",
+    "C'est le plus grand marais !",
+    "Hop, fusion !",
+    "Tout le monde dans la vase !"
+  ],
+  "say_replace": {"CLAC": "clak", "clac": "clak", "Splatch": "Splatche"},
+  "colors": {
+    "base": [224, 212, 255],
+    "stripe": [236, 228, 255],
+    "inner": [252, 250, 255],
+    "inner_edge": [115, 75, 200],
+    "neon": [
+      [90, 200, 90], [60, 170, 120], [160, 120, 70], [250, 150, 50],
+      [160, 90, 220], [40, 190, 190], [70, 150, 60], [235, 90, 160]
+    ]
+  },
+  "pattern": "stripes",
+  "voice": {"engine": "mb-fr1", "pitch": 58, "speed": 176},
+  "music": {
+    "bpm": 112,
+    "chords": [[57, 60, 64, 69], [53, 57, 60, 65], [60, 64, 67, 72], [55, 59, 62, 67]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.4"],
+    "3": ["pew"],
+    "4": ["slide_whistle:0"],
+    "5": ["record_scratch"],
+    "6": ["dun_dun_dun"],
+    "7": ["airhorn"]
+  },
+  "seed_range": [1180, 1210],
+  "post": {
+    "caption": "Du petit têtard au DRAGON ROYAL 🐸🐉 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #marais #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le DRAGON ROYAL des marais 🐸🐉",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["marais", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

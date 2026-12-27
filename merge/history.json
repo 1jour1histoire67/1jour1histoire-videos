@@ -860,6 +860,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 26/12 (lancée 17:33 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Fête inventé. Rebondissement : UNE ÉPINGLE ! (POP). Fond jaune beurre, motif rays, bpm 122."
+    },
+    {
+      "n": 43,
+      "slug": "marais_merge_43",
+      "date": "2026-12-27",
+      "theme": "Marais",
+      "pattern": "stripes",
+      "base": [
+        224,
+        212,
+        255
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        1180,
+        1210
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 27/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Marais inventé. Rebondissement : UN HÉRON ! (CLAC). Fond lilas, motif stripes, bpm 112 (la-fa-do-sol)."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
