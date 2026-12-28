@@ -1,0 +1,71 @@
+{
+  "slug": "dressing_merge_44",
+  "episode": 44,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "PYJAMA ROYAL !",
+  "hook_voice": "Devine ce que devient ce tout petit bouton !",
+  "twist_title": "UNE MITE !",
+  "twist_boom": "SCRONCH !",
+  "twist_voice": [
+    "Oh non ! Une mite affamée s'envole dans le dressing !",
+    "Elle grignote les chaussettes, scronch, scronch, scronch !",
+    "Ouf, elle préfère les cookies ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Pyjama royal tout doux !",
+  "extra": {
+    "2": ["Un gant tout chaud !"],
+    "3": ["Un bonnet à pompon !"],
+    "4": ["Un tee-shirt tout frais !"],
+    "5": ["Un pull qui gratte !"],
+    "6": ["Un manteau géant !"]
+  },
+  "fill": [
+    "Allez, on range le dressing !",
+    "Ça plie de partout !",
+    "Regarde celui-là !",
+    "Encore un bouton !",
+    "Ça glisse, ça glisse !",
+    "Hop, fusion !",
+    "On y est presque !",
+    "Quelle chaussette !",
+    "Attention, ça déborde !",
+    "Où est l'autre chaussette ?",
+    "Hop, un de plus !",
+    "Le plus grand dressing du monde !",
+    "Tout doux, tout doux !",
+    "Tout le monde dans le tiroir !"
+  ],
+  "say_replace": {"SCRONCH": "scronche", "scronch": "scronche", "tee-shirt": "ti-cheurte", "Tee-shirt": "Ti-cheurte", "TEE-SHIRT": "ti-cheurte", "cookies": "coukize"},
+  "colors": {
+    "base": [255, 216, 196],
+    "stripe": [255, 228, 212],
+    "inner": [255, 251, 247],
+    "inner_edge": [215, 95, 60],
+    "neon": [
+      [235, 90, 70], [60, 150, 235], [250, 180, 40], [235, 80, 150],
+      [60, 190, 120], [150, 90, 220], [40, 170, 190], [250, 130, 40]
+    ]
+  },
+  "pattern": "dots",
+  "voice": {"engine": "mb-fr4", "pitch": 66, "speed": 170},
+  "music": {
+    "bpm": 128,
+    "chords": [[62, 66, 69, 74], [59, 62, 66, 71], [55, 59, 62, 67], [57, 61, 64, 69]]
+  },
+  "sfx_reveal": {
+    "2": ["ding"],
+    "3": ["clown_honk"],
+    "4": ["squeak:1.2"],
+    "5": ["slide_whistle:1"],
+    "6": ["vine_boom"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [1210, 1240],
+  "post": {
+    "caption": "Du petit bouton au PYJAMA ROYAL 🧦👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #dressing #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le PYJAMA ROYAL 🧦👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["dressing", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

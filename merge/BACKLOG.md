@@ -41,5 +41,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **CUISINE** (ép. 41) : Sucre → Cuillère → Tasse → Bol → Mixeur → Poêle → Four → MARMITE ROYALE. Rebondissement : UN GRILLE-PAIN ! Bruitages : squeak, ding, pew, clown_honk, dun_dun_dun, cheer.
 - [x] **FÊTE** (ép. 42) : Confetti → Serpentin → Ballon → Chapeau de fête → Lampion → Piñata → Montgolfière → FEU D'ARTIFICE ROYAL. Rebondissement : UNE ÉPINGLE ! Bruitages : slide_whistle, clown_honk, ding, drumroll, vine_boom, airhorn3.
 - [x] **MARAIS** (ép. 43) : Têtard → Grenouille → Tortue → Lézard → Serpent → Iguane → Crocodile → DRAGON ROYAL. Rebondissement : UN HÉRON ! Bruitages : squeak, pew, slide_whistle, record_scratch, dun_dun_dun, airhorn.
+- [x] **DRESSING** (ép. 44) : Bouton → Chaussette → Gant → Bonnet → Tee-shirt → Pull → Manteau → PYJAMA ROYAL. Rebondissement : UNE MITE ! Bruitages : ding, clown_honk, squeak, slide_whistle, vine_boom, airhorn3.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
