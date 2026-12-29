@@ -1,0 +1,71 @@
+{
+  "slug": "pizza_merge_45",
+  "episode": 45,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "PIZZA ROYALE !",
+  "hook_voice": "Devine ce que devient cette toute petite olive !",
+  "twist_title": "UN ANANAS !",
+  "twist_boom": "SPLOUF !",
+  "twist_voice": [
+    "Oh non ! Un ananas veut monter sur la pizza !",
+    "Il roule partout dans la pizzeria, splouf, splouf, splouf !",
+    "Ouf, il repart dans la salade de fruits ! On continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Pizza royale qui file !",
+  "extra": {
+    "2": ["Une rondelle de tomate !"],
+    "3": ["Une part toute chaude !"],
+    "4": ["Un calzone bien gonflé !"],
+    "5": ["Une pizza qui file !"],
+    "6": ["Une pizza géante !"]
+  },
+  "fill": [
+    "Allez, on enfourne !",
+    "Ça fond de partout !",
+    "Regarde celle-là !",
+    "Encore une olive !",
+    "Ça file, ça file !",
+    "Hop, fusion !",
+    "On y est presque !",
+    "Quel champignon !",
+    "Attention, c'est chaud !",
+    "Encore un peu de fromage !",
+    "Hop, une de plus !",
+    "La plus grande pizzeria du monde !",
+    "Ça sent trop bon !",
+    "Tout le monde au four !"
+  ],
+  "say_replace": {"SPLOUF": "splouffe", "splouf": "splouffe", "calzone": "kalzoné", "Calzone": "Kalzoné", "CALZONE": "kalzoné"},
+  "colors": {
+    "base": [190, 225, 255],
+    "stripe": [212, 236, 255],
+    "inner": [250, 253, 255],
+    "inner_edge": [210, 70, 50],
+    "neon": [
+      [230, 70, 50], [60, 170, 90], [250, 180, 40], [235, 90, 150],
+      [50, 140, 230], [150, 90, 220], [250, 130, 40], [40, 175, 175]
+    ]
+  },
+  "pattern": "checker",
+  "voice": {"engine": "mb-fr1", "pitch": 64, "speed": 168},
+  "music": {
+    "bpm": 118,
+    "chords": [[57, 60, 64, 69], [53, 57, 60, 65], [60, 64, 67, 72], [55, 59, 62, 67]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.3"],
+    "3": ["ding"],
+    "4": ["fart"],
+    "5": ["slide_whistle:1"],
+    "6": ["vine_boom"],
+    "7": ["airhorn"]
+  },
+  "seed_range": [1240, 1270],
+  "post": {
+    "caption": "De la petite olive à la PIZZA ROYALE 🍕👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #pizza #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la PIZZA ROYALE 🍕👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["pizza", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}

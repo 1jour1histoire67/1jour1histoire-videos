@@ -902,6 +902,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 28/12 (lancée 16:25 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Dressing inventé. Rebondissement : UNE MITE ! (SCRONCH). Fond pêche, motif dots, bpm 128 (ré-si-sol-la)."
+    },
+    {
+      "n": 45,
+      "slug": "pizza_merge_45",
+      "date": "2026-12-29",
+      "theme": "Pizza",
+      "pattern": "checker",
+      "base": [
+        190,
+        225,
+        255
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        1240,
+        1270
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 29/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Pizza inventé. Rebondissement : UN ANANAS ! (SPLOUF). Fond bleu ciel, motif checker, bpm 118 (la-fa-do-sol)."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
