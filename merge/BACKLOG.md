@@ -43,5 +43,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **MARAIS** (ép. 43) : Têtard → Grenouille → Tortue → Lézard → Serpent → Iguane → Crocodile → DRAGON ROYAL. Rebondissement : UN HÉRON ! Bruitages : squeak, pew, slide_whistle, record_scratch, dun_dun_dun, airhorn.
 - [x] **DRESSING** (ép. 44) : Bouton → Chaussette → Gant → Bonnet → Tee-shirt → Pull → Manteau → PYJAMA ROYAL. Rebondissement : UNE MITE ! Bruitages : ding, clown_honk, squeak, slide_whistle, vine_boom, airhorn3.
 - [x] **PIZZA** (ép. 45) : Olive → Champignon → Tomate → Part de pizza → Calzone → Pizza → Pizza géante → PIZZA ROYALE. Rebondissement : UN ANANAS ! Bruitages : squeak, ding, fart, slide_whistle, vine_boom, airhorn.
+- [x] **CIRQUE** (ép. 46) : Cacahuète → Nez rouge → Balle de jonglage → Quille → Otarie → Clown → Éléphant → CHAPITEAU ROYAL (personnages inventés). Rebondissement : UNE TARTE ! (tarte à la crème). Bruitages : squeak, clown_honk, drumroll, slide_whistle, vine_boom, airhorn3.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)

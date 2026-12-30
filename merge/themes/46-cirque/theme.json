@@ -1,0 +1,188 @@
+{
+  "slug": "cirque_merge_46",
+  "episode": 46,
+  "hook_intro": "DEVINE LE",
+  "hook_title": "CHAPITEAU ROYAL !",
+  "hook_voice": "Devine ce que devient cette toute petite cacahuète !",
+  "twist_title": "UNE TARTE !",
+  "twist_boom": "SPLATCH !",
+  "twist_voice": [
+    "Oh non ! Une tarte à la crème fonce sur la piste !",
+    "Elle saute sur tout le monde, splatch, splatch, splatch !",
+    "Ouf, le public l'a mangée ! Le spectacle continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LE",
+  "final_voice": "Chapiteau royal du plus grand cirque !",
+  "extra": {
+    "2": [
+      "Une balle qui jongle toute seule !"
+    ],
+    "3": [
+      "Une quille qui fait la toupie !"
+    ],
+    "4": [
+      "Une otarie avec son ballon !"
+    ],
+    "5": [
+      "Un clown qui fait pouet !"
+    ],
+    "6": [
+      "Un éléphant tout fier !"
+    ]
+  },
+  "fill": [
+    "Mesdames et messieurs !",
+    "Roulement de tambour !",
+    "Regarde celle-là !",
+    "Encore une cacahuète !",
+    "Ça jongle, ça jongle !",
+    "Hop, fusion !",
+    "On y est presque !",
+    "Quel numéro !",
+    "Attention à la piste !",
+    "Tout le monde applaudit !",
+    "Hop, une de plus !",
+    "Le plus grand cirque du monde !",
+    "Quel spectacle !",
+    "Allez, en piste !"
+  ],
+  "say_replace": {
+    "SPLATCH": "splatche",
+    "splatch": "splatche",
+    "pouet": "pouette"
+  },
+  "colors": {
+    "base": [
+      200,
+      245,
+      215
+    ],
+    "stripe": [
+      225,
+      252,
+      232
+    ],
+    "inner": [
+      252,
+      255,
+      253
+    ],
+    "inner_edge": [
+      220,
+      50,
+      70
+    ],
+    "neon": [
+      [
+        230,
+        50,
+        70
+      ],
+      [
+        250,
+        180,
+        30
+      ],
+      [
+        60,
+        150,
+        235
+      ],
+      [
+        240,
+        110,
+        30
+      ],
+      [
+        160,
+        80,
+        220
+      ],
+      [
+        40,
+        170,
+        110
+      ],
+      [
+        235,
+        80,
+        160
+      ],
+      [
+        30,
+        165,
+        190
+      ]
+    ]
+  },
+  "pattern": "rays",
+  "voice": {
+    "engine": "mb-fr4",
+    "pitch": 62,
+    "speed": 174
+  },
+  "music": {
+    "bpm": 136,
+    "chords": [
+      [
+        60,
+        64,
+        67,
+        72
+      ],
+      [
+        57,
+        60,
+        64,
+        69
+      ],
+      [
+        62,
+        65,
+        69,
+        74
+      ],
+      [
+        55,
+        59,
+        62,
+        67
+      ]
+    ]
+  },
+  "sfx_reveal": {
+    "2": [
+      "squeak:1.5"
+    ],
+    "3": [
+      "clown_honk"
+    ],
+    "4": [
+      "drumroll"
+    ],
+    "5": [
+      "slide_whistle:1"
+    ],
+    "6": [
+      "vine_boom"
+    ],
+    "7": [
+      "airhorn3"
+    ]
+  },
+  "seed_range": [
+    1270,
+    1300
+  ],
+  "post": {
+    "caption": "De la petite cacahuète au CHAPITEAU ROYAL 🎪👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #cirque #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé le CHAPITEAU ROYAL 🎪👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": [
+      "cirque",
+      "jeu de fusion",
+      "brainrot",
+      "satisfying"
+    ]
+  }
+}

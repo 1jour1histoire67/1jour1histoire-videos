@@ -923,6 +923,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 29/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Pizza inventé. Rebondissement : UN ANANAS ! (SPLOUF). Fond bleu ciel, motif checker, bpm 118 (la-fa-do-sol)."
+    },
+    {
+      "n": 46,
+      "slug": "cirque_merge_46",
+      "date": "2026-12-30",
+      "theme": "Cirque",
+      "pattern": "rays",
+      "base": [
+        200,
+        245,
+        215
+      ],
+      "voice": "mb-fr4",
+      "seed_range": [
+        1270,
+        1300
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 30/12 (lancée 13:37 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Cirque inventé. Rebondissement : UNE TARTE ! (SPLATCH, tarte à la crème). Fond vert menthe, motif rays, bpm 136 (do-la-ré-sol). Graine 1298."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
