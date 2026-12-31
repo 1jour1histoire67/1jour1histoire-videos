@@ -944,6 +944,27 @@
       "tiktok": "NON publié : navigateur dédié non connecté",
       "instagram": "NON publié : navigateur dédié non connecté",
       "note": "Tâche du 30/12 (lancée 13:37 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Cirque inventé. Rebondissement : UNE TARTE ! (SPLATCH, tarte à la crème). Fond vert menthe, motif rays, bpm 136 (do-la-ré-sol). Graine 1298."
+    },
+    {
+      "n": 47,
+      "slug": "bricolage_merge_47",
+      "date": "2026-12-31",
+      "theme": "Bricolage",
+      "pattern": "spiral",
+      "base": [
+        255,
+        238,
+        165
+      ],
+      "voice": "mb-fr1",
+      "seed_range": [
+        1300,
+        1330
+      ],
+      "youtube": "NON publié : navigateur dédié non connecté",
+      "tiktok": "NON publié : navigateur dédié non connecté",
+      "instagram": "NON publié : navigateur dédié non connecté",
+      "note": "Tâche du 31/12 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Bricolage inventé. Rebondissement : UN AIMANT ! (CLONG). Fond jaune soleil, motif spiral, bpm 124 (sol-mi-do-ré). Graine 1305."
     }
   ],
   "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."
