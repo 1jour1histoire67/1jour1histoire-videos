@@ -1,0 +1,73 @@
+{
+  "slug": "gaming_merge_48",
+  "episode": 48,
+  "hook_intro": "DEVINE LA",
+  "hook_title": "CONSOLE ROYALE !",
+  "hook_voice": "Devine ce que devient ce tout petit pixel !",
+  "twist_title": "PANNE DE COURANT !",
+  "twist_boom": "BZZZT !",
+  "twist_voice": [
+    "Oh non ! La prise se débranche toute seule !",
+    "Tout s'éteint, bzzzt, l'écran devient noir !",
+    "Ouf, on la rebranche ! La partie continue !"
+  ],
+  "final_intro": "TU AS CRÉÉ LA",
+  "final_voice": "Console royale, niveau légendaire débloqué !",
+  "extra": {
+    "2": ["Une manette qui vibre de joie !"],
+    "3": ["Un casque qui chante dans les oreilles !"],
+    "4": ["Un clavier qui fait clic clic clic !"],
+    "5": ["Un écran tout lumineux !"],
+    "6": ["Une borne d'arcade rétro !"]
+  },
+  "fill": [
+    "Allez, on joue !",
+    "Niveau suivant !",
+    "Regarde celui-là !",
+    "Encore un pixel !",
+    "Combo, combo !",
+    "Hop, fusion !",
+    "On y est presque !",
+    "Quel joueur !",
+    "Attention, boss final !",
+    "Score de champion !",
+    "Hop, un de plus !",
+    "Sauvegarde en cours !",
+    "Bonus débloqué !",
+    "Allez, on monte !"
+  ],
+  "say_replace": {
+    "BZZZT": "bzzz",
+    "bzzzt": "bzzz",
+    "clic clic clic": "clique clique clique",
+    "Combo": "Combeau"
+  },
+  "colors": {
+    "base": [255, 205, 222],
+    "stripe": [255, 226, 236],
+    "inner": [255, 250, 253],
+    "inner_edge": [150, 70, 220],
+    "neon": [[150, 70, 220], [30, 160, 230], [240, 70, 120], [40, 180, 120], [250, 150, 20], [90, 90, 230], [230, 60, 60], [20, 170, 190]]
+  },
+  "pattern": "checker",
+  "voice": {"engine": "mb-fr4", "pitch": 66, "speed": 176},
+  "music": {
+    "bpm": 132,
+    "chords": [[57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67], [52, 55, 59, 64]]
+  },
+  "sfx_reveal": {
+    "2": ["squeak:1.3"],
+    "3": ["ding"],
+    "4": ["pew"],
+    "5": ["slide_whistle:1"],
+    "6": ["drumroll"],
+    "7": ["airhorn3"]
+  },
+  "seed_range": [1330, 1360],
+  "post": {
+    "caption": "Du petit pixel à la CONSOLE ROYALE 🎮👑 Tu t'arrêtes à quel niveau ? Commente 1 à 8 👇 #gaming #jeudefusion #brainrot #satisfying",
+    "title": "J'ai créé la CONSOLE ROYALE 🎮👑",
+    "youtube_category": "ENTERTAINMENT",
+    "tags": ["gaming", "jeu de fusion", "brainrot", "satisfying"]
+  }
+}
