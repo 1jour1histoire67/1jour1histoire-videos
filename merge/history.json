@@ -1,5 +1,5 @@
 {
- "next_episode": 41,
+ "next_episode": 50,
  "episodes": [
   {
    "n": 1,
@@ -986,6 +986,27 @@
    "tiktok": "NON publié : navigateur dédié non connecté",
    "instagram": "NON publié : navigateur dédié non connecté",
    "note": "Tâche du 01/01 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Gaming inventé (objets génériques, aucune marque). Rebondissement : PANNE DE COURANT ! (prise grognonne, BZZZT). Fond rose bonbon, motif checker, bpm 132 (la-fa-sol-mi). Graine 1333."
+  },
+  {
+   "n": 49,
+   "slug": "boulangerie_merge_49",
+   "date": "2027-01-02",
+   "theme": "Boulangerie",
+   "pattern": "dots",
+   "base": [
+    215,
+    205,
+    255
+   ],
+   "voice": "mb-fr1",
+   "seed_range": [
+    1360,
+    1390
+   ],
+   "youtube": "NON publié : navigateur dédié non connecté",
+   "tiktok": "NON publié : navigateur dédié non connecté",
+   "instagram": "NON publié : navigateur dédié non connecté",
+   "note": "Tâche du 02/01 (lancée 13:14 UTC). Navigateur 1f793a53 absent (seul 88efa203 connecté, non utilisé) : vidéo + textes envoyés à Noé pour publication manuelle. BACKLOG vide : thème Boulangerie inventé (galette des rois, Épiphanie le 6/01). Rebondissement : UN PIGEON ! (ROUCOU, pigeon gourmand). Fond lilas, motif dots, bpm 112 (ré-sol-la-fa)."
   }
  ],
  "stats_notes": "TikTok : tous ~250 vues. Visionnage moyen ép1 8,2 s ; ép3 4,5 s (fond sombre) ; ép5 8,05 s, 1,6 % jusqu'au bout (fond clair + bruitages). Décrochage principal à 0:01."

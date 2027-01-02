@@ -46,5 +46,6 @@ Chaque ligne donne : les 8 niveaux, puis le rebondissement (le personnage de `ma
 - [x] **CIRQUE** (ép. 46) : Cacahuète → Nez rouge → Balle de jonglage → Quille → Otarie → Clown → Éléphant → CHAPITEAU ROYAL (personnages inventés). Rebondissement : UNE TARTE ! (tarte à la crème). Bruitages : squeak, clown_honk, drumroll, slide_whistle, vine_boom, airhorn3.
 - [x] **BRICOLAGE** (ép. 47) : Clou → Écrou → Mètre ruban → Marteau → Pot de peinture → Perceuse → Caisse à outils → ATELIER ROYAL. Rebondissement : UN AIMANT ! Bruitages : pew, ding, slide_whistle, record_scratch, vine_boom, airhorn.
 - [x] **GAMING** (ép. 48) : Pixel → Souris → Manette → Casque → Clavier → Écran → Borne d'arcade → CONSOLE ROYALE (objets génériques, aucune marque). Rebondissement : PANNE DE COURANT ! (prise grognonne). Bruitages : squeak, ding, pew, slide_whistle, drumroll, airhorn3.
+- [x] **BOULANGERIE** (ép. 49) : Grain de blé → Sac de farine → Pain au lait → Baguette → Brioche → Pain de campagne → Four à pain → GALETTE ROYALE. Rebondissement : UN PIGEON ! (gourmand). Bruitages : ding, squeak, clown_honk, slide_whistle, vine_boom, airhorn.
 ## Déjà faits
 - [x] Nugget (ép. 1), Croissant (ép. 2), Chat (ép. 3), Manif (ép. 4), Ferme (ép. 5)
